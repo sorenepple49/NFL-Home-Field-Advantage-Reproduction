@@ -202,3 +202,9 @@ The primary chronological split implements the paper's plan:
 Keep data source credited as [Benz/Bliss/Lopez research dataset](https://github.com/ThompsonJamesBliss/comprehensive_survey_american_football_home_adv/blob/main/data/final/NFL_games.csv). Commit the `.R`, `.stan`, `.md`, the cleaned input dataset if redistribution is permitted, audit logs, small result tables, and final plots. Do not commit unvalidated or invented stadium metadata, massive MCMC binary fit files, or drafts misrepresented as final. Include R and package version output (`sessionInfo()`) with the submission.
 
 **Validation status:** Drafted against the user-supplied source-code snippets and publicly documented original data schema. The full RStan pipeline could not be executed in this environment because the R/RStan toolchain and original local data were unavailable. Run the scripts, inspect diagnostics, and reconcile the resulting estimates with the research paper before submission.
+
+<!-- weather-m4-index:start -->
+### Weather-adjusted home-field advantage index (M4)
+
+The [weather M4 results](docs/WEATHER_M4_RESULTS.md) compare the matched-sample attendance-aware M3 against M4 with outdoor wind, precipitation and temperature. The [stadium HFA index](results/venue_models_weather_m4/home_field_advantage_index.md) ranks M4 posterior venue effects with 95% credible intervals (**100 = no venue-specific adjustment; 10 index units = 1 scoring-margin point**). Weather's test RMSE benefit is very small and not consistent across evaluation periods. The index is historical (venues observed in 2004–2015 training), not a current stadium power ranking.
+<!-- weather-m4-index:end -->
