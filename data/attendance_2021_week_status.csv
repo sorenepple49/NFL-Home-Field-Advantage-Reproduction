@@ -1,0 +1,577 @@
+season,team,week,source_value,source_status,attendance
+2021,Arizona Cardinals,1,67216,reported_positive,67216
+2021,Arizona Cardinals,2,60115,reported_positive,60115
+2021,Arizona Cardinals,3,58012,reported_positive,58012
+2021,Arizona Cardinals,4,70003,reported_positive,70003
+2021,Arizona Cardinals,5,62716,reported_positive,62716
+2021,Arizona Cardinals,6,67431,reported_positive,67431
+2021,Arizona Cardinals,7,60297,reported_positive,60297
+2021,Arizona Cardinals,8,63696,reported_positive,63696
+2021,Arizona Cardinals,9,59012,reported_positive,59012
+2021,Arizona Cardinals,10,62400,reported_positive,62400
+2021,Arizona Cardinals,11,68833,reported_positive,68833
+2021,Arizona Cardinals,12,Bye,bye,
+2021,Arizona Cardinals,13,60803,reported_positive,60803
+2021,Arizona Cardinals,14,63999,reported_positive,63999
+2021,Arizona Cardinals,15,45211,reported_positive,45211
+2021,Arizona Cardinals,16,63900,reported_positive,63900
+2021,Arizona Cardinals,17,93459,reported_positive,93459
+2021,Arizona Cardinals,18,63858,reported_positive,63858
+2021,Atlanta Falcons,1,68633,reported_positive,68633
+2021,Atlanta Falcons,2,63694,reported_positive,63694
+2021,Atlanta Falcons,3,75307,reported_positive,75307
+2021,Atlanta Falcons,4,68333,reported_positive,68333
+2021,Atlanta Falcons,5,60589,reported_positive,60589
+2021,Atlanta Falcons,6,Bye,bye,
+2021,Atlanta Falcons,7,62739,reported_positive,62739
+2021,Atlanta Falcons,8,68583,reported_positive,68583
+2021,Atlanta Falcons,9,69170,reported_positive,69170
+2021,Atlanta Falcons,10,93436,reported_positive,93436
+2021,Atlanta Falcons,11,68286,reported_positive,68286
+2021,Atlanta Falcons,12,60031,reported_positive,60031
+2021,Atlanta Falcons,13,69366,reported_positive,69366
+2021,Atlanta Falcons,14,72243,reported_positive,72243
+2021,Atlanta Falcons,15,71650,reported_positive,71650
+2021,Atlanta Falcons,16,68638,reported_positive,68638
+2021,Atlanta Falcons,17,64948,reported_positive,64948
+2021,Atlanta Falcons,18,68336,reported_positive,68336
+2021,Baltimore Ravens,1,61756,reported_positive,61756
+2021,Baltimore Ravens,2,70417,reported_positive,70417
+2021,Baltimore Ravens,3,50788,reported_positive,50788
+2021,Baltimore Ravens,4,76490,reported_positive,76490
+2021,Baltimore Ravens,5,70510,reported_positive,70510
+2021,Baltimore Ravens,6,70704,reported_positive,70704
+2021,Baltimore Ravens,7,70659,reported_positive,70659
+2021,Baltimore Ravens,8,Bye,bye,
+2021,Baltimore Ravens,9,70599,reported_positive,70599
+2021,Baltimore Ravens,10,65948,reported_positive,65948
+2021,Baltimore Ravens,11,60679,reported_positive,60679
+2021,Baltimore Ravens,12,70355,reported_positive,70355
+2021,Baltimore Ravens,13,59303,reported_positive,59303
+2021,Baltimore Ravens,14,67431,reported_positive,67431
+2021,Baltimore Ravens,15,70815,reported_positive,70815
+2021,Baltimore Ravens,16,63922,reported_positive,63922
+2021,Baltimore Ravens,17,70328,reported_positive,70328
+2021,Baltimore Ravens,18,70453,reported_positive,70453
+2021,Buffalo Bills,1,69787,reported_positive,69787
+2021,Buffalo Bills,2,65040,reported_positive,65040
+2021,Buffalo Bills,3,68434,reported_positive,68434
+2021,Buffalo Bills,4,68087,reported_positive,68087
+2021,Buffalo Bills,5,73389,reported_positive,73389
+2021,Buffalo Bills,6,69419,reported_positive,69419
+2021,Buffalo Bills,7,Bye,bye,
+2021,Buffalo Bills,8,69355,reported_positive,69355
+2021,Buffalo Bills,9,63110,reported_positive,63110
+2021,Buffalo Bills,10,77625,reported_positive,77625
+2021,Buffalo Bills,11,69866,reported_positive,69866
+2021,Buffalo Bills,12,69170,reported_positive,69170
+2021,Buffalo Bills,13,69694,reported_positive,69694
+2021,Buffalo Bills,14,,blank_in_PFR_table,
+2021,Buffalo Bills,15,65398,reported_positive,65398
+2021,Buffalo Bills,16,65878,reported_positive,65878
+2021,Buffalo Bills,17,64948,reported_positive,64948
+2021,Buffalo Bills,18,64783,reported_positive,64783
+2021,Carolina Panthers,1,70211,reported_positive,70211
+2021,Carolina Panthers,2,70675,reported_positive,70675
+2021,Carolina Panthers,3,68320,reported_positive,68320
+2021,Carolina Panthers,4,93262,reported_positive,93262
+2021,Carolina Panthers,5,72545,reported_positive,72545
+2021,Carolina Panthers,6,72104,reported_positive,72104
+2021,Carolina Panthers,7,71889,reported_positive,71889
+2021,Carolina Panthers,8,68583,reported_positive,68583
+2021,Carolina Panthers,9,72203,reported_positive,72203
+2021,Carolina Panthers,10,62400,reported_positive,62400
+2021,Carolina Panthers,11,73350,reported_positive,73350
+2021,Carolina Panthers,12,62389,reported_positive,62389
+2021,Carolina Panthers,13,Bye,bye,
+2021,Carolina Panthers,14,72243,reported_positive,72243
+2021,Carolina Panthers,15,65398,reported_positive,65398
+2021,Carolina Panthers,16,71918,reported_positive,71918
+2021,Carolina Panthers,17,69170,reported_positive,69170
+2021,Carolina Panthers,18,65473,reported_positive,65473
+2021,Chicago Bears,1,70445,reported_positive,70445
+2021,Chicago Bears,2,60840,reported_positive,60840
+2021,Chicago Bears,3,67431,reported_positive,67431
+2021,Chicago Bears,4,61468,reported_positive,61468
+2021,Chicago Bears,5,59122,reported_positive,59122
+2021,Chicago Bears,6,62332,reported_positive,62332
+2021,Chicago Bears,7,65635,reported_positive,65635
+2021,Chicago Bears,8,60877,reported_positive,60877
+2021,Chicago Bears,9,60788,reported_positive,60788
+2021,Chicago Bears,10,Bye,bye,
+2021,Chicago Bears,11,60679,reported_positive,60679
+2021,Chicago Bears,12,56355,reported_positive,56355
+2021,Chicago Bears,13,60803,reported_positive,60803
+2021,Chicago Bears,14,78273,reported_positive,78273
+2021,Chicago Bears,15,60082,reported_positive,60082
+2021,Chicago Bears,16,68492,reported_positive,68492
+2021,Chicago Bears,17,59594,reported_positive,59594
+2021,Chicago Bears,18,66625,reported_positive,66625
+2021,Cincinnati Bengals,1,56525,reported_positive,56525
+2021,Cincinnati Bengals,2,60840,reported_positive,60840
+2021,Cincinnati Bengals,3,58076,reported_positive,58076
+2021,Cincinnati Bengals,4,63198,reported_positive,63198
+2021,Cincinnati Bengals,5,64195,reported_positive,64195
+2021,Cincinnati Bengals,6,50831,reported_positive,50831
+2021,Cincinnati Bengals,7,70659,reported_positive,70659
+2021,Cincinnati Bengals,8,67503,reported_positive,67503
+2021,Cincinnati Bengals,9,65451,reported_positive,65451
+2021,Cincinnati Bengals,10,Bye,bye,
+2021,Cincinnati Bengals,11,61712,reported_positive,61712
+2021,Cincinnati Bengals,12,63238,reported_positive,63238
+2021,Cincinnati Bengals,13,51414,reported_positive,51414
+2021,Cincinnati Bengals,14,50481,reported_positive,50481
+2021,Cincinnati Bengals,15,76134,reported_positive,76134
+2021,Cincinnati Bengals,16,63922,reported_positive,63922
+2021,Cincinnati Bengals,17,64505,reported_positive,64505
+2021,Cincinnati Bengals,18,67431,reported_positive,67431
+2021,Cleveland Browns,1,72973,reported_positive,72973
+2021,Cleveland Browns,2,67431,reported_positive,67431
+2021,Cleveland Browns,3,67431,reported_positive,67431
+2021,Cleveland Browns,4,66703,reported_positive,66703
+2021,Cleveland Browns,5,70240,reported_positive,70240
+2021,Cleveland Browns,6,67431,reported_positive,67431
+2021,Cleveland Browns,7,67431,reported_positive,67431
+2021,Cleveland Browns,8,67431,reported_positive,67431
+2021,Cleveland Browns,9,65451,reported_positive,65451
+2021,Cleveland Browns,10,65878,reported_positive,65878
+2021,Cleveland Browns,11,67431,reported_positive,67431
+2021,Cleveland Browns,12,70355,reported_positive,70355
+2021,Cleveland Browns,13,Bye,bye,
+2021,Cleveland Browns,14,67431,reported_positive,67431
+2021,Cleveland Browns,15,,blank_in_PFR_table,
+2021,Cleveland Browns,16,77901,reported_positive,77901
+2021,Cleveland Browns,17,63624,reported_positive,63624
+2021,Cleveland Browns,18,67431,reported_positive,67431
+2021,Dallas Cowboys,1,65566,reported_positive,65566
+2021,Dallas Cowboys,2,70240,reported_positive,70240
+2021,Dallas Cowboys,3,93267,reported_positive,93267
+2021,Dallas Cowboys,4,93262,reported_positive,93262
+2021,Dallas Cowboys,5,93476,reported_positive,93476
+2021,Dallas Cowboys,6,65878,reported_positive,65878
+2021,Dallas Cowboys,7,Bye,bye,
+2021,Dallas Cowboys,8,66633,reported_positive,66633
+2021,Dallas Cowboys,9,93503,reported_positive,93503
+2021,Dallas Cowboys,10,93436,reported_positive,93436
+2021,Dallas Cowboys,11,73494,reported_positive,73494
+2021,Dallas Cowboys,12,93483,reported_positive,93483
+2021,Dallas Cowboys,13,69170,reported_positive,69170
+2021,Dallas Cowboys,14,61308,reported_positive,61308
+2021,Dallas Cowboys,15,77413,reported_positive,77413
+2021,Dallas Cowboys,16,93482,reported_positive,93482
+2021,Dallas Cowboys,17,93459,reported_positive,93459
+2021,Dallas Cowboys,18,69796,reported_positive,69796
+2021,Denver Broncos,1,74119,reported_positive,74119
+2021,Denver Broncos,2,58461,reported_positive,58461
+2021,Denver Broncos,3,75882,reported_positive,75882
+2021,Denver Broncos,4,76490,reported_positive,76490
+2021,Denver Broncos,5,59841,reported_positive,59841
+2021,Denver Broncos,6,76854,reported_positive,76854
+2021,Denver Broncos,7,67431,reported_positive,67431
+2021,Denver Broncos,8,75973,reported_positive,75973
+2021,Denver Broncos,9,93503,reported_positive,93503
+2021,Denver Broncos,10,76766,reported_positive,76766
+2021,Denver Broncos,11,Bye,bye,
+2021,Denver Broncos,12,75807,reported_positive,75807
+2021,Denver Broncos,13,73185,reported_positive,73185
+2021,Denver Broncos,14,76211,reported_positive,76211
+2021,Denver Broncos,15,76134,reported_positive,76134
+2021,Denver Broncos,16,60972,reported_positive,60972
+2021,Denver Broncos,17,70240,reported_positive,70240
+2021,Denver Broncos,18,76012,reported_positive,76012
+2021,Detroit Lions,1,59374,reported_positive,59374
+2021,Detroit Lions,2,77240,reported_positive,77240
+2021,Detroit Lions,3,50788,reported_positive,50788
+2021,Detroit Lions,4,61468,reported_positive,61468
+2021,Detroit Lions,5,66538,reported_positive,66538
+2021,Detroit Lions,6,50831,reported_positive,50831
+2021,Detroit Lions,7,70540,reported_positive,70540
+2021,Detroit Lions,8,47192,reported_positive,47192
+2021,Detroit Lions,9,Bye,bye,
+2021,Detroit Lions,10,58716,reported_positive,58716
+2021,Detroit Lions,11,67431,reported_positive,67431
+2021,Detroit Lions,12,56355,reported_positive,56355
+2021,Detroit Lions,13,45691,reported_positive,45691
+2021,Detroit Lions,14,76211,reported_positive,76211
+2021,Detroit Lions,15,45211,reported_positive,45211
+2021,Detroit Lions,16,68638,reported_positive,68638
+2021,Detroit Lions,17,68043,reported_positive,68043
+2021,Detroit Lions,18,56735,reported_positive,56735
+2021,Green Bay Packers,1,35242,reported_positive,35242
+2021,Green Bay Packers,2,77240,reported_positive,77240
+2021,Green Bay Packers,3,69853,reported_positive,69853
+2021,Green Bay Packers,4,78281,reported_positive,78281
+2021,Green Bay Packers,5,64195,reported_positive,64195
+2021,Green Bay Packers,6,62332,reported_positive,62332
+2021,Green Bay Packers,7,78219,reported_positive,78219
+2021,Green Bay Packers,8,63696,reported_positive,63696
+2021,Green Bay Packers,9,73476,reported_positive,73476
+2021,Green Bay Packers,10,78235,reported_positive,78235
+2021,Green Bay Packers,11,66959,reported_positive,66959
+2021,Green Bay Packers,12,77948,reported_positive,77948
+2021,Green Bay Packers,13,Bye,bye,
+2021,Green Bay Packers,14,78273,reported_positive,78273
+2021,Green Bay Packers,15,70815,reported_positive,70815
+2021,Green Bay Packers,16,77901,reported_positive,77901
+2021,Green Bay Packers,17,77832,reported_positive,77832
+2021,Green Bay Packers,18,56735,reported_positive,56735
+2021,Houston Texans,1,68105,reported_positive,68105
+2021,Houston Texans,2,67431,reported_positive,67431
+2021,Houston Texans,3,68320,reported_positive,68320
+2021,Houston Texans,4,68087,reported_positive,68087
+2021,Houston Texans,5,68450,reported_positive,68450
+2021,Houston Texans,6,57947,reported_positive,57947
+2021,Houston Texans,7,60297,reported_positive,60297
+2021,Houston Texans,8,66013,reported_positive,66013
+2021,Houston Texans,9,60232,reported_positive,60232
+2021,Houston Texans,10,Bye,bye,
+2021,Houston Texans,11,67395,reported_positive,67395
+2021,Houston Texans,12,65120,reported_positive,65120
+2021,Houston Texans,13,65291,reported_positive,65291
+2021,Houston Texans,14,67610,reported_positive,67610
+2021,Houston Texans,15,60252,reported_positive,60252
+2021,Houston Texans,16,65674,reported_positive,65674
+2021,Houston Texans,17,71612,reported_positive,71612
+2021,Houston Texans,18,66722,reported_positive,66722
+2021,Indianapolis Colts,1,63347,reported_positive,63347
+2021,Indianapolis Colts,2,63076,reported_positive,63076
+2021,Indianapolis Colts,3,67914,reported_positive,67914
+2021,Indianapolis Colts,4,64571,reported_positive,64571
+2021,Indianapolis Colts,5,70510,reported_positive,70510
+2021,Indianapolis Colts,6,57947,reported_positive,57947
+2021,Indianapolis Colts,7,56576,reported_positive,56576
+2021,Indianapolis Colts,8,59175,reported_positive,59175
+2021,Indianapolis Colts,9,59593,reported_positive,59593
+2021,Indianapolis Colts,10,60622,reported_positive,60622
+2021,Indianapolis Colts,11,69866,reported_positive,69866
+2021,Indianapolis Colts,12,66140,reported_positive,66140
+2021,Indianapolis Colts,13,65291,reported_positive,65291
+2021,Indianapolis Colts,14,Bye,bye,
+2021,Indianapolis Colts,15,66391,reported_positive,66391
+2021,Indianapolis Colts,16,63900,reported_positive,63900
+2021,Indianapolis Colts,17,65985,reported_positive,65985
+2021,Indianapolis Colts,18,60516,reported_positive,60516
+2021,Jacksonville Jaguars,1,68105,reported_positive,68105
+2021,Jacksonville Jaguars,2,58461,reported_positive,58461
+2021,Jacksonville Jaguars,3,58012,reported_positive,58012
+2021,Jacksonville Jaguars,4,63198,reported_positive,63198
+2021,Jacksonville Jaguars,5,58282,reported_positive,58282
+2021,Jacksonville Jaguars,6,60784,reported_positive,60784
+2021,Jacksonville Jaguars,7,Bye,bye,
+2021,Jacksonville Jaguars,8,67243,reported_positive,67243
+2021,Jacksonville Jaguars,9,63110,reported_positive,63110
+2021,Jacksonville Jaguars,10,60622,reported_positive,60622
+2021,Jacksonville Jaguars,11,60268,reported_positive,60268
+2021,Jacksonville Jaguars,12,60031,reported_positive,60031
+2021,Jacksonville Jaguars,13,70801,reported_positive,70801
+2021,Jacksonville Jaguars,14,67808,reported_positive,67808
+2021,Jacksonville Jaguars,15,60252,reported_positive,60252
+2021,Jacksonville Jaguars,16,67120,reported_positive,67120
+2021,Jacksonville Jaguars,17,65878,reported_positive,65878
+2021,Jacksonville Jaguars,18,60516,reported_positive,60516
+2021,Kansas City Chiefs,1,72973,reported_positive,72973
+2021,Kansas City Chiefs,2,70417,reported_positive,70417
+2021,Kansas City Chiefs,3,72980,reported_positive,72980
+2021,Kansas City Chiefs,4,69796,reported_positive,69796
+2021,Kansas City Chiefs,5,73389,reported_positive,73389
+2021,Kansas City Chiefs,6,51322,reported_positive,51322
+2021,Kansas City Chiefs,7,69484,reported_positive,69484
+2021,Kansas City Chiefs,8,72898,reported_positive,72898
+2021,Kansas City Chiefs,9,73476,reported_positive,73476
+2021,Kansas City Chiefs,10,62125,reported_positive,62125
+2021,Kansas City Chiefs,11,73494,reported_positive,73494
+2021,Kansas City Chiefs,12,Bye,bye,
+2021,Kansas City Chiefs,13,73185,reported_positive,73185
+2021,Kansas City Chiefs,14,73278,reported_positive,73278
+2021,Kansas City Chiefs,15,70240,reported_positive,70240
+2021,Kansas City Chiefs,16,73371,reported_positive,73371
+2021,Kansas City Chiefs,17,64505,reported_positive,64505
+2021,Kansas City Chiefs,18,76012,reported_positive,76012
+2021,Las Vegas Raiders,1,61756,reported_positive,61756
+2021,Las Vegas Raiders,2,63707,reported_positive,63707
+2021,Las Vegas Raiders,3,59311,reported_positive,59311
+2021,Las Vegas Raiders,4,70240,reported_positive,70240
+2021,Las Vegas Raiders,5,59122,reported_positive,59122
+2021,Las Vegas Raiders,6,76854,reported_positive,76854
+2021,Las Vegas Raiders,7,62000,reported_positive,62000
+2021,Las Vegas Raiders,8,Bye,bye,
+2021,Las Vegas Raiders,9,74512,reported_positive,74512
+2021,Las Vegas Raiders,10,62125,reported_positive,62125
+2021,Las Vegas Raiders,11,61712,reported_positive,61712
+2021,Las Vegas Raiders,12,93483,reported_positive,93483
+2021,Las Vegas Raiders,13,61607,reported_positive,61607
+2021,Las Vegas Raiders,14,73278,reported_positive,73278
+2021,Las Vegas Raiders,15,,blank_in_PFR_table,
+2021,Las Vegas Raiders,16,60972,reported_positive,60972
+2021,Las Vegas Raiders,17,65985,reported_positive,65985
+2021,Las Vegas Raiders,18,62068,reported_positive,62068
+2021,Los Angeles Chargers,1,52753,reported_positive,52753
+2021,Los Angeles Chargers,2,70240,reported_positive,70240
+2021,Los Angeles Chargers,3,72980,reported_positive,72980
+2021,Los Angeles Chargers,4,70240,reported_positive,70240
+2021,Los Angeles Chargers,5,70240,reported_positive,70240
+2021,Los Angeles Chargers,6,70704,reported_positive,70704
+2021,Los Angeles Chargers,7,Bye,bye,
+2021,Los Angeles Chargers,8,70240,reported_positive,70240
+2021,Los Angeles Chargers,9,69796,reported_positive,69796
+2021,Los Angeles Chargers,10,70240,reported_positive,70240
+2021,Los Angeles Chargers,11,70240,reported_positive,70240
+2021,Los Angeles Chargers,12,75807,reported_positive,75807
+2021,Los Angeles Chargers,13,51414,reported_positive,51414
+2021,Los Angeles Chargers,14,70240,reported_positive,70240
+2021,Los Angeles Chargers,15,70240,reported_positive,70240
+2021,Los Angeles Chargers,16,65674,reported_positive,65674
+2021,Los Angeles Chargers,17,70240,reported_positive,70240
+2021,Los Angeles Chargers,18,62068,reported_positive,62068
+2021,Los Angeles Rams,1,70445,reported_positive,70445
+2021,Los Angeles Rams,2,63076,reported_positive,63076
+2021,Los Angeles Rams,3,73205,reported_positive,73205
+2021,Los Angeles Rams,4,70003,reported_positive,70003
+2021,Los Angeles Rams,5,68747,reported_positive,68747
+2021,Los Angeles Rams,6,73920,reported_positive,73920
+2021,Los Angeles Rams,7,70540,reported_positive,70540
+2021,Los Angeles Rams,8,66013,reported_positive,66013
+2021,Los Angeles Rams,9,71785,reported_positive,71785
+2021,Los Angeles Rams,10,64256,reported_positive,64256
+2021,Los Angeles Rams,11,Bye,bye,
+2021,Los Angeles Rams,12,77948,reported_positive,77948
+2021,Los Angeles Rams,13,70801,reported_positive,70801
+2021,Los Angeles Rams,14,63999,reported_positive,63999
+2021,Los Angeles Rams,15,71565,reported_positive,71565
+2021,Los Angeles Rams,16,66708,reported_positive,66708
+2021,Los Angeles Rams,17,70328,reported_positive,70328
+2021,Los Angeles Rams,18,74447,reported_positive,74447
+2021,Miami Dolphins,1,65878,reported_positive,65878
+2021,Miami Dolphins,2,65040,reported_positive,65040
+2021,Miami Dolphins,3,59311,reported_positive,59311
+2021,Miami Dolphins,4,64571,reported_positive,64571
+2021,Miami Dolphins,5,65570,reported_positive,65570
+2021,Miami Dolphins,6,60784,reported_positive,60784
+2021,Miami Dolphins,7,62739,reported_positive,62739
+2021,Miami Dolphins,8,69355,reported_positive,69355
+2021,Miami Dolphins,9,60232,reported_positive,60232
+2021,Miami Dolphins,10,65948,reported_positive,65948
+2021,Miami Dolphins,11,72303,reported_positive,72303
+2021,Miami Dolphins,12,62389,reported_positive,62389
+2021,Miami Dolphins,13,65898,reported_positive,65898
+2021,Miami Dolphins,14,Bye,bye,
+2021,Miami Dolphins,15,66035,reported_positive,66035
+2021,Miami Dolphins,16,69170,reported_positive,69170
+2021,Miami Dolphins,17,69091,reported_positive,69091
+2021,Miami Dolphins,18,66514,reported_positive,66514
+2021,Minnesota Vikings,1,56525,reported_positive,56525
+2021,Minnesota Vikings,2,60115,reported_positive,60115
+2021,Minnesota Vikings,3,66729,reported_positive,66729
+2021,Minnesota Vikings,4,66703,reported_positive,66703
+2021,Minnesota Vikings,5,66538,reported_positive,66538
+2021,Minnesota Vikings,6,72104,reported_positive,72104
+2021,Minnesota Vikings,7,Bye,bye,
+2021,Minnesota Vikings,8,66633,reported_positive,66633
+2021,Minnesota Vikings,9,70599,reported_positive,70599
+2021,Minnesota Vikings,10,70240,reported_positive,70240
+2021,Minnesota Vikings,11,66959,reported_positive,66959
+2021,Minnesota Vikings,12,71493,reported_positive,71493
+2021,Minnesota Vikings,13,45691,reported_positive,45691
+2021,Minnesota Vikings,14,66718,reported_positive,66718
+2021,Minnesota Vikings,15,60082,reported_positive,60082
+2021,Minnesota Vikings,16,66708,reported_positive,66708
+2021,Minnesota Vikings,17,77832,reported_positive,77832
+2021,Minnesota Vikings,18,66625,reported_positive,66625
+2021,New England Patriots,1,65878,reported_positive,65878
+2021,New England Patriots,2,75626,reported_positive,75626
+2021,New England Patriots,3,65878,reported_positive,65878
+2021,New England Patriots,4,65878,reported_positive,65878
+2021,New England Patriots,5,68450,reported_positive,68450
+2021,New England Patriots,6,65878,reported_positive,65878
+2021,New England Patriots,7,65878,reported_positive,65878
+2021,New England Patriots,8,70240,reported_positive,70240
+2021,New England Patriots,9,72203,reported_positive,72203
+2021,New England Patriots,10,65878,reported_positive,65878
+2021,New England Patriots,11,68286,reported_positive,68286
+2021,New England Patriots,12,65878,reported_positive,65878
+2021,New England Patriots,13,69694,reported_positive,69694
+2021,New England Patriots,14,Bye,bye,
+2021,New England Patriots,15,66391,reported_positive,66391
+2021,New England Patriots,16,65878,reported_positive,65878
+2021,New England Patriots,17,65878,reported_positive,65878
+2021,New England Patriots,18,66514,reported_positive,66514
+2021,New Orleans Saints,1,35242,reported_positive,35242
+2021,New Orleans Saints,2,70675,reported_positive,70675
+2021,New Orleans Saints,3,65878,reported_positive,65878
+2021,New Orleans Saints,4,69170,reported_positive,69170
+2021,New Orleans Saints,5,50137,reported_positive,50137
+2021,New Orleans Saints,6,Bye,bye,
+2021,New Orleans Saints,7,68563,reported_positive,68563
+2021,New Orleans Saints,8,69170,reported_positive,69170
+2021,New Orleans Saints,9,69170,reported_positive,69170
+2021,New Orleans Saints,10,69414,reported_positive,69414
+2021,New Orleans Saints,11,69796,reported_positive,69796
+2021,New Orleans Saints,12,69170,reported_positive,69170
+2021,New Orleans Saints,13,69170,reported_positive,69170
+2021,New Orleans Saints,14,69129,reported_positive,69129
+2021,New Orleans Saints,15,65744,reported_positive,65744
+2021,New Orleans Saints,16,69170,reported_positive,69170
+2021,New Orleans Saints,17,69170,reported_positive,69170
+2021,New Orleans Saints,18,68336,reported_positive,68336
+2021,New York Giants,1,74119,reported_positive,74119
+2021,New York Giants,2,50118,reported_positive,50118
+2021,New York Giants,3,75307,reported_positive,75307
+2021,New York Giants,4,69170,reported_positive,69170
+2021,New York Giants,5,93476,reported_positive,93476
+2021,New York Giants,6,73920,reported_positive,73920
+2021,New York Giants,7,71889,reported_positive,71889
+2021,New York Giants,8,72898,reported_positive,72898
+2021,New York Giants,9,74512,reported_positive,74512
+2021,New York Giants,10,Bye,bye,
+2021,New York Giants,11,65643,reported_positive,65643
+2021,New York Giants,12,73969,reported_positive,73969
+2021,New York Giants,13,65898,reported_positive,65898
+2021,New York Giants,14,70240,reported_positive,70240
+2021,New York Giants,15,77413,reported_positive,77413
+2021,New York Giants,16,69796,reported_positive,69796
+2021,New York Giants,17,59594,reported_positive,59594
+2021,New York Giants,18,69923,reported_positive,69923
+2021,New York Jets,1,70211,reported_positive,70211
+2021,New York Jets,2,75626,reported_positive,75626
+2021,New York Jets,3,75882,reported_positive,75882
+2021,New York Jets,4,70232,reported_positive,70232
+2021,New York Jets,5,60589,reported_positive,60589
+2021,New York Jets,6,Bye,bye,
+2021,New York Jets,7,65878,reported_positive,65878
+2021,New York Jets,8,67503,reported_positive,67503
+2021,New York Jets,9,59593,reported_positive,59593
+2021,New York Jets,10,77625,reported_positive,77625
+2021,New York Jets,11,72303,reported_positive,72303
+2021,New York Jets,12,65120,reported_positive,65120
+2021,New York Jets,13,73311,reported_positive,73311
+2021,New York Jets,14,69129,reported_positive,69129
+2021,New York Jets,15,66035,reported_positive,66035
+2021,New York Jets,16,67120,reported_positive,67120
+2021,New York Jets,17,72243,reported_positive,72243
+2021,New York Jets,18,64783,reported_positive,64783
+2021,Philadelphia Eagles,1,68633,reported_positive,68633
+2021,Philadelphia Eagles,2,69796,reported_positive,69796
+2021,Philadelphia Eagles,3,93267,reported_positive,93267
+2021,Philadelphia Eagles,4,69796,reported_positive,69796
+2021,Philadelphia Eagles,5,72545,reported_positive,72545
+2021,Philadelphia Eagles,6,69796,reported_positive,69796
+2021,Philadelphia Eagles,7,62000,reported_positive,62000
+2021,Philadelphia Eagles,8,47192,reported_positive,47192
+2021,Philadelphia Eagles,9,69796,reported_positive,69796
+2021,Philadelphia Eagles,10,76766,reported_positive,76766
+2021,Philadelphia Eagles,11,69796,reported_positive,69796
+2021,Philadelphia Eagles,12,73969,reported_positive,73969
+2021,Philadelphia Eagles,13,73311,reported_positive,73311
+2021,Philadelphia Eagles,14,Bye,bye,
+2021,Philadelphia Eagles,15,69796,reported_positive,69796
+2021,Philadelphia Eagles,16,69796,reported_positive,69796
+2021,Philadelphia Eagles,17,51563,reported_positive,51563
+2021,Philadelphia Eagles,18,69796,reported_positive,69796
+2021,Pittsburgh Steelers,1,69787,reported_positive,69787
+2021,Pittsburgh Steelers,2,63707,reported_positive,63707
+2021,Pittsburgh Steelers,3,58076,reported_positive,58076
+2021,Pittsburgh Steelers,4,78281,reported_positive,78281
+2021,Pittsburgh Steelers,5,59841,reported_positive,59841
+2021,Pittsburgh Steelers,6,60821,reported_positive,60821
+2021,Pittsburgh Steelers,7,Bye,bye,
+2021,Pittsburgh Steelers,8,67431,reported_positive,67431
+2021,Pittsburgh Steelers,9,60788,reported_positive,60788
+2021,Pittsburgh Steelers,10,58716,reported_positive,58716
+2021,Pittsburgh Steelers,11,70240,reported_positive,70240
+2021,Pittsburgh Steelers,12,63238,reported_positive,63238
+2021,Pittsburgh Steelers,13,59303,reported_positive,59303
+2021,Pittsburgh Steelers,14,66718,reported_positive,66718
+2021,Pittsburgh Steelers,15,59521,reported_positive,59521
+2021,Pittsburgh Steelers,16,73371,reported_positive,73371
+2021,Pittsburgh Steelers,17,63624,reported_positive,63624
+2021,Pittsburgh Steelers,18,70453,reported_positive,70453
+2021,San Francisco 49ers,1,59374,reported_positive,59374
+2021,San Francisco 49ers,2,69796,reported_positive,69796
+2021,San Francisco 49ers,3,69853,reported_positive,69853
+2021,San Francisco 49ers,4,68912,reported_positive,68912
+2021,San Francisco 49ers,5,62716,reported_positive,62716
+2021,San Francisco 49ers,6,Bye,bye,
+2021,San Francisco 49ers,7,56576,reported_positive,56576
+2021,San Francisco 49ers,8,60877,reported_positive,60877
+2021,San Francisco 49ers,9,59012,reported_positive,59012
+2021,San Francisco 49ers,10,64256,reported_positive,64256
+2021,San Francisco 49ers,11,60268,reported_positive,60268
+2021,San Francisco 49ers,12,71493,reported_positive,71493
+2021,San Francisco 49ers,13,68758,reported_positive,68758
+2021,San Francisco 49ers,14,50481,reported_positive,50481
+2021,San Francisco 49ers,15,71650,reported_positive,71650
+2021,San Francisco 49ers,16,69361,reported_positive,69361
+2021,San Francisco 49ers,17,71612,reported_positive,71612
+2021,San Francisco 49ers,18,74447,reported_positive,74447
+2021,Seattle Seahawks,1,63347,reported_positive,63347
+2021,Seattle Seahawks,2,68585,reported_positive,68585
+2021,Seattle Seahawks,3,66729,reported_positive,66729
+2021,Seattle Seahawks,4,68912,reported_positive,68912
+2021,Seattle Seahawks,5,68747,reported_positive,68747
+2021,Seattle Seahawks,6,60821,reported_positive,60821
+2021,Seattle Seahawks,7,68563,reported_positive,68563
+2021,Seattle Seahawks,8,67243,reported_positive,67243
+2021,Seattle Seahawks,9,Bye,bye,
+2021,Seattle Seahawks,10,78235,reported_positive,78235
+2021,Seattle Seahawks,11,68833,reported_positive,68833
+2021,Seattle Seahawks,12,52680,reported_positive,52680
+2021,Seattle Seahawks,13,68758,reported_positive,68758
+2021,Seattle Seahawks,14,67610,reported_positive,67610
+2021,Seattle Seahawks,15,71565,reported_positive,71565
+2021,Seattle Seahawks,16,68492,reported_positive,68492
+2021,Seattle Seahawks,17,68043,reported_positive,68043
+2021,Seattle Seahawks,18,63858,reported_positive,63858
+2021,Tampa Bay Buccaneers,1,65566,reported_positive,65566
+2021,Tampa Bay Buccaneers,2,63694,reported_positive,63694
+2021,Tampa Bay Buccaneers,3,73205,reported_positive,73205
+2021,Tampa Bay Buccaneers,4,65878,reported_positive,65878
+2021,Tampa Bay Buccaneers,5,65570,reported_positive,65570
+2021,Tampa Bay Buccaneers,6,69796,reported_positive,69796
+2021,Tampa Bay Buccaneers,7,65635,reported_positive,65635
+2021,Tampa Bay Buccaneers,8,69170,reported_positive,69170
+2021,Tampa Bay Buccaneers,9,Bye,bye,
+2021,Tampa Bay Buccaneers,10,52128,reported_positive,52128
+2021,Tampa Bay Buccaneers,11,65643,reported_positive,65643
+2021,Tampa Bay Buccaneers,12,66140,reported_positive,66140
+2021,Tampa Bay Buccaneers,13,69366,reported_positive,69366
+2021,Tampa Bay Buccaneers,14,,blank_in_PFR_table,
+2021,Tampa Bay Buccaneers,15,65744,reported_positive,65744
+2021,Tampa Bay Buccaneers,16,71918,reported_positive,71918
+2021,Tampa Bay Buccaneers,17,72243,reported_positive,72243
+2021,Tampa Bay Buccaneers,18,65473,reported_positive,65473
+2021,Tennessee Titans,1,67216,reported_positive,67216
+2021,Tennessee Titans,2,68585,reported_positive,68585
+2021,Tennessee Titans,3,67914,reported_positive,67914
+2021,Tennessee Titans,4,70232,reported_positive,70232
+2021,Tennessee Titans,5,58282,reported_positive,58282
+2021,Tennessee Titans,6,69419,reported_positive,69419
+2021,Tennessee Titans,7,69484,reported_positive,69484
+2021,Tennessee Titans,8,59175,reported_positive,59175
+2021,Tennessee Titans,9,71785,reported_positive,71785
+2021,Tennessee Titans,10,69414,reported_positive,69414
+2021,Tennessee Titans,11,67395,reported_positive,67395
+2021,Tennessee Titans,12,65878,reported_positive,65878
+2021,Tennessee Titans,13,Bye,bye,
+2021,Tennessee Titans,14,67808,reported_positive,67808
+2021,Tennessee Titans,15,59521,reported_positive,59521
+2021,Tennessee Titans,16,69361,reported_positive,69361
+2021,Tennessee Titans,17,69091,reported_positive,69091
+2021,Tennessee Titans,18,66722,reported_positive,66722
+2021,Washington Football Team,1,52753,reported_positive,52753
+2021,Washington Football Team,2,50118,reported_positive,50118
+2021,Washington Football Team,3,68434,reported_positive,68434
+2021,Washington Football Team,4,68333,reported_positive,68333
+2021,Washington Football Team,5,50137,reported_positive,50137
+2021,Washington Football Team,6,51322,reported_positive,51322
+2021,Washington Football Team,7,78219,reported_positive,78219
+2021,Washington Football Team,8,75973,reported_positive,75973
+2021,Washington Football Team,9,Bye,bye,
+2021,Washington Football Team,10,52128,reported_positive,52128
+2021,Washington Football Team,11,73350,reported_positive,73350
+2021,Washington Football Team,12,52680,reported_positive,52680
+2021,Washington Football Team,13,61607,reported_positive,61607
+2021,Washington Football Team,14,61308,reported_positive,61308
+2021,Washington Football Team,15,69796,reported_positive,69796
+2021,Washington Football Team,16,93482,reported_positive,93482
+2021,Washington Football Team,17,51563,reported_positive,51563
+2021,Washington Football Team,18,69923,reported_positive,69923

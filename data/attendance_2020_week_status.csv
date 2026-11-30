@@ -1,0 +1,545 @@
+season,team,week,source_value,source_status,attendance
+2020,Arizona Cardinals,1,,blank_in_PFR_table,
+2020,Arizona Cardinals,2,,blank_in_PFR_table,
+2020,Arizona Cardinals,3,,blank_in_PFR_table,
+2020,Arizona Cardinals,4,5120,reported_positive,5120
+2020,Arizona Cardinals,5,,blank_in_PFR_table,
+2020,Arizona Cardinals,6,25174,reported_positive,25174
+2020,Arizona Cardinals,7,1200,reported_positive,1200
+2020,Arizona Cardinals,8,Bye,bye,
+2020,Arizona Cardinals,9,4200,reported_positive,4200
+2020,Arizona Cardinals,10,4200,reported_positive,4200
+2020,Arizona Cardinals,11,,blank_in_PFR_table,
+2020,Arizona Cardinals,12,,blank_in_PFR_table,
+2020,Arizona Cardinals,13,,blank_in_PFR_table,
+2020,Arizona Cardinals,14,,blank_in_PFR_table,
+2020,Arizona Cardinals,15,,blank_in_PFR_table,
+2020,Arizona Cardinals,16,,blank_in_PFR_table,
+2020,Arizona Cardinals,17,,blank_in_PFR_table,
+2020,Atlanta Falcons,1,,blank_in_PFR_table,
+2020,Atlanta Falcons,2,21708,reported_positive,21708
+2020,Atlanta Falcons,3,,blank_in_PFR_table,
+2020,Atlanta Falcons,4,,blank_in_PFR_table,
+2020,Atlanta Falcons,5,6656,reported_positive,6656
+2020,Atlanta Falcons,6,,blank_in_PFR_table,
+2020,Atlanta Falcons,7,7796,reported_positive,7796
+2020,Atlanta Falcons,8,5240,reported_positive,5240
+2020,Atlanta Falcons,9,7665,reported_positive,7665
+2020,Atlanta Falcons,10,Bye,bye,
+2020,Atlanta Falcons,11,6000,reported_positive,6000
+2020,Atlanta Falcons,12,9124,reported_positive,9124
+2020,Atlanta Falcons,13,8713,reported_positive,8713
+2020,Atlanta Falcons,14,,blank_in_PFR_table,
+2020,Atlanta Falcons,15,10703,reported_positive,10703
+2020,Atlanta Falcons,16,13470,reported_positive,13470
+2020,Atlanta Falcons,17,16009,reported_positive,16009
+2020,Baltimore Ravens,1,,blank_in_PFR_table,
+2020,Baltimore Ravens,2,,blank_in_PFR_table,
+2020,Baltimore Ravens,3,,blank_in_PFR_table,
+2020,Baltimore Ravens,4,,blank_in_PFR_table,
+2020,Baltimore Ravens,5,,blank_in_PFR_table,
+2020,Baltimore Ravens,6,,blank_in_PFR_table,
+2020,Baltimore Ravens,7,Bye,bye,
+2020,Baltimore Ravens,8,4345,reported_positive,4345
+2020,Baltimore Ravens,9,12200,reported_positive,12200
+2020,Baltimore Ravens,10,,blank_in_PFR_table,
+2020,Baltimore Ravens,11,,blank_in_PFR_table,
+2020,Baltimore Ravens,12,,blank_in_PFR_table,
+2020,Baltimore Ravens,13,,blank_in_PFR_table,
+2020,Baltimore Ravens,14,11974,reported_positive,11974
+2020,Baltimore Ravens,15,,blank_in_PFR_table,
+2020,Baltimore Ravens,16,,blank_in_PFR_table,
+2020,Baltimore Ravens,17,10499,reported_positive,10499
+2020,Buffalo Bills,1,,blank_in_PFR_table,
+2020,Buffalo Bills,2,11075,reported_positive,11075
+2020,Buffalo Bills,3,,blank_in_PFR_table,
+2020,Buffalo Bills,4,,blank_in_PFR_table,
+2020,Buffalo Bills,5,8403,reported_positive,8403
+2020,Buffalo Bills,6,,blank_in_PFR_table,
+2020,Buffalo Bills,7,,blank_in_PFR_table,
+2020,Buffalo Bills,8,,blank_in_PFR_table,
+2020,Buffalo Bills,9,,blank_in_PFR_table,
+2020,Buffalo Bills,10,4200,reported_positive,4200
+2020,Buffalo Bills,11,Bye,bye,
+2020,Buffalo Bills,12,,blank_in_PFR_table,
+2020,Buffalo Bills,13,,blank_in_PFR_table,
+2020,Buffalo Bills,14,,blank_in_PFR_table,
+2020,Buffalo Bills,15,,blank_in_PFR_table,
+2020,Buffalo Bills,16,,blank_in_PFR_table,
+2020,Buffalo Bills,17,,blank_in_PFR_table,
+2020,Carolina Panthers,1,,blank_in_PFR_table,
+2020,Carolina Panthers,2,,blank_in_PFR_table,
+2020,Carolina Panthers,3,,blank_in_PFR_table,
+2020,Carolina Panthers,4,5120,reported_positive,5120
+2020,Carolina Panthers,5,6656,reported_positive,6656
+2020,Carolina Panthers,6,5240,reported_positive,5240
+2020,Carolina Panthers,7,3000,reported_positive,3000
+2020,Carolina Panthers,8,5240,reported_positive,5240
+2020,Carolina Panthers,9,12073,reported_positive,12073
+2020,Carolina Panthers,10,5815,reported_positive,5815
+2020,Carolina Panthers,11,5546,reported_positive,5546
+2020,Carolina Panthers,12,,blank_in_PFR_table,
+2020,Carolina Panthers,13,Bye,bye,
+2020,Carolina Panthers,14,5768,reported_positive,5768
+2020,Carolina Panthers,15,,blank_in_PFR_table,
+2020,Carolina Panthers,16,,blank_in_PFR_table,
+2020,Carolina Panthers,17,1500,reported_positive,1500
+2020,Chicago Bears,1,,blank_in_PFR_table,
+2020,Chicago Bears,2,,blank_in_PFR_table,
+2020,Chicago Bears,3,,blank_in_PFR_table,
+2020,Chicago Bears,4,,blank_in_PFR_table,
+2020,Chicago Bears,5,,blank_in_PFR_table,
+2020,Chicago Bears,6,5240,reported_positive,5240
+2020,Chicago Bears,7,,blank_in_PFR_table,
+2020,Chicago Bears,8,,blank_in_PFR_table,
+2020,Chicago Bears,9,13871,reported_positive,13871
+2020,Chicago Bears,10,,blank_in_PFR_table,
+2020,Chicago Bears,11,Bye,bye,
+2020,Chicago Bears,12,,blank_in_PFR_table,
+2020,Chicago Bears,13,,blank_in_PFR_table,
+2020,Chicago Bears,14,,blank_in_PFR_table,
+2020,Chicago Bears,15,,blank_in_PFR_table,
+2020,Chicago Bears,16,17445,reported_positive,17445
+2020,Chicago Bears,17,,blank_in_PFR_table,
+2020,Cincinnati Bengals,1,,blank_in_PFR_table,
+2020,Cincinnati Bengals,2,6000,reported_positive,6000
+2020,Cincinnati Bengals,3,,blank_in_PFR_table,
+2020,Cincinnati Bengals,4,6243,reported_positive,6243
+2020,Cincinnati Bengals,5,,blank_in_PFR_table,
+2020,Cincinnati Bengals,6,12453,reported_positive,12453
+2020,Cincinnati Bengals,7,9732,reported_positive,9732
+2020,Cincinnati Bengals,8,9712,reported_positive,9712
+2020,Cincinnati Bengals,9,Bye,bye,
+2020,Cincinnati Bengals,10,5909,reported_positive,5909
+2020,Cincinnati Bengals,11,,blank_in_PFR_table,
+2020,Cincinnati Bengals,12,10208,reported_positive,10208
+2020,Cincinnati Bengals,13,12577,reported_positive,12577
+2020,Cincinnati Bengals,14,10322,reported_positive,10322
+2020,Cincinnati Bengals,15,10249,reported_positive,10249
+2020,Cincinnati Bengals,16,12344,reported_positive,12344
+2020,Cincinnati Bengals,17,10499,reported_positive,10499
+2020,Cleveland Browns,1,,blank_in_PFR_table,
+2020,Cleveland Browns,2,6000,reported_positive,6000
+2020,Cleveland Browns,3,6000,reported_positive,6000
+2020,Cleveland Browns,4,25021,reported_positive,25021
+2020,Cleveland Browns,5,11759,reported_positive,11759
+2020,Cleveland Browns,6,5260,reported_positive,5260
+2020,Cleveland Browns,7,9732,reported_positive,9732
+2020,Cleveland Browns,8,10972,reported_positive,10972
+2020,Cleveland Browns,9,Bye,bye,
+2020,Cleveland Browns,10,10613,reported_positive,10613
+2020,Cleveland Browns,11,11133,reported_positive,11133
+2020,Cleveland Browns,12,15926,reported_positive,15926
+2020,Cleveland Browns,13,13986,reported_positive,13986
+2020,Cleveland Browns,14,11974,reported_positive,11974
+2020,Cleveland Browns,15,,blank_in_PFR_table,
+2020,Cleveland Browns,16,,blank_in_PFR_table,
+2020,Cleveland Browns,17,11989,reported_positive,11989
+2020,Dallas Cowboys,1,,blank_in_PFR_table,
+2020,Dallas Cowboys,2,21708,reported_positive,21708
+2020,Dallas Cowboys,3,,blank_in_PFR_table,
+2020,Dallas Cowboys,4,25021,reported_positive,25021
+2020,Dallas Cowboys,5,25147,reported_positive,25147
+2020,Dallas Cowboys,6,25174,reported_positive,25174
+2020,Dallas Cowboys,7,,blank_in_PFR_table,
+2020,Dallas Cowboys,8,,blank_in_PFR_table,
+2020,Dallas Cowboys,9,31700,reported_positive,31700
+2020,Dallas Cowboys,10,Bye,bye,
+2020,Dallas Cowboys,11,,blank_in_PFR_table,
+2020,Dallas Cowboys,12,30048,reported_positive,30048
+2020,Dallas Cowboys,13,,blank_in_PFR_table,
+2020,Dallas Cowboys,14,10322,reported_positive,10322
+2020,Dallas Cowboys,15,30092,reported_positive,30092
+2020,Dallas Cowboys,16,30131,reported_positive,30131
+2020,Dallas Cowboys,17,,blank_in_PFR_table,
+2020,Denver Broncos,1,,blank_in_PFR_table,
+2020,Denver Broncos,2,,blank_in_PFR_table,
+2020,Denver Broncos,3,5226,reported_positive,5226
+2020,Denver Broncos,4,,blank_in_PFR_table,
+2020,Denver Broncos,5,Bye,bye,
+2020,Denver Broncos,6,,blank_in_PFR_table,
+2020,Denver Broncos,7,5314,reported_positive,5314
+2020,Denver Broncos,8,5231,reported_positive,5231
+2020,Denver Broncos,9,7665,reported_positive,7665
+2020,Denver Broncos,10,,blank_in_PFR_table,
+2020,Denver Broncos,11,5351,reported_positive,5351
+2020,Denver Broncos,12,,blank_in_PFR_table,
+2020,Denver Broncos,13,12578,reported_positive,12578
+2020,Denver Broncos,14,5768,reported_positive,5768
+2020,Denver Broncos,15,,blank_in_PFR_table,
+2020,Denver Broncos,16,,blank_in_PFR_table,
+2020,Denver Broncos,17,,blank_in_PFR_table,
+2020,Detroit Lions,1,,blank_in_PFR_table,
+2020,Detroit Lions,2,,blank_in_PFR_table,
+2020,Detroit Lions,3,,blank_in_PFR_table,
+2020,Detroit Lions,4,,blank_in_PFR_table,
+2020,Detroit Lions,5,Bye,bye,
+2020,Detroit Lions,6,14513,reported_positive,14513
+2020,Detroit Lions,7,7796,reported_positive,7796
+2020,Detroit Lions,8,,blank_in_PFR_table,
+2020,Detroit Lions,9,,blank_in_PFR_table,
+2020,Detroit Lions,10,,blank_in_PFR_table,
+2020,Detroit Lions,11,5546,reported_positive,5546
+2020,Detroit Lions,12,,blank_in_PFR_table,
+2020,Detroit Lions,13,,blank_in_PFR_table,
+2020,Detroit Lions,14,,blank_in_PFR_table,
+2020,Detroit Lions,15,13797,reported_positive,13797
+2020,Detroit Lions,16,,blank_in_PFR_table,
+2020,Detroit Lions,17,,blank_in_PFR_table,
+2020,Green Bay Packers,1,,blank_in_PFR_table,
+2020,Green Bay Packers,2,,blank_in_PFR_table,
+2020,Green Bay Packers,3,748,reported_positive,748
+2020,Green Bay Packers,4,,blank_in_PFR_table,
+2020,Green Bay Packers,5,Bye,bye,
+2020,Green Bay Packers,6,15540,reported_positive,15540
+2020,Green Bay Packers,7,12618,reported_positive,12618
+2020,Green Bay Packers,8,,blank_in_PFR_table,
+2020,Green Bay Packers,9,,blank_in_PFR_table,
+2020,Green Bay Packers,10,,blank_in_PFR_table,
+2020,Green Bay Packers,11,12495,reported_positive,12495
+2020,Green Bay Packers,12,,blank_in_PFR_table,
+2020,Green Bay Packers,13,,blank_in_PFR_table,
+2020,Green Bay Packers,14,,blank_in_PFR_table,
+2020,Green Bay Packers,15,,blank_in_PFR_table,
+2020,Green Bay Packers,16,,blank_in_PFR_table,
+2020,Green Bay Packers,17,,blank_in_PFR_table,
+2020,Houston Texans,1,15895,reported_positive,15895
+2020,Houston Texans,2,,blank_in_PFR_table,
+2020,Houston Texans,3,,blank_in_PFR_table,
+2020,Houston Texans,4,12102,reported_positive,12102
+2020,Houston Texans,5,12413,reported_positive,12413
+2020,Houston Texans,6,10166,reported_positive,10166
+2020,Houston Texans,7,12618,reported_positive,12618
+2020,Houston Texans,8,Bye,bye,
+2020,Houston Texans,9,15668,reported_positive,15668
+2020,Houston Texans,10,10613,reported_positive,10613
+2020,Houston Texans,11,12503,reported_positive,12503
+2020,Houston Texans,12,,blank_in_PFR_table,
+2020,Houston Texans,13,12316,reported_positive,12316
+2020,Houston Texans,14,,blank_in_PFR_table,
+2020,Houston Texans,15,9992,reported_positive,9992
+2020,Houston Texans,16,12344,reported_positive,12344
+2020,Houston Texans,17,12504,reported_positive,12504
+2020,Indianapolis Colts,1,14100,reported_positive,14100
+2020,Indianapolis Colts,2,2500,reported_positive,2500
+2020,Indianapolis Colts,3,7480,reported_positive,7480
+2020,Indianapolis Colts,4,,blank_in_PFR_table,
+2020,Indianapolis Colts,5,11759,reported_positive,11759
+2020,Indianapolis Colts,6,12453,reported_positive,12453
+2020,Indianapolis Colts,7,Bye,bye,
+2020,Indianapolis Colts,8,,blank_in_PFR_table,
+2020,Indianapolis Colts,9,12200,reported_positive,12200
+2020,Indianapolis Colts,10,13949,reported_positive,13949
+2020,Indianapolis Colts,11,12495,reported_positive,12495
+2020,Indianapolis Colts,12,12464,reported_positive,12464
+2020,Indianapolis Colts,13,12316,reported_positive,12316
+2020,Indianapolis Colts,14,,blank_in_PFR_table,
+2020,Indianapolis Colts,15,9992,reported_positive,9992
+2020,Indianapolis Colts,16,,blank_in_PFR_table,
+2020,Indianapolis Colts,17,9976,reported_positive,9976
+2020,Jacksonville Jaguars,1,14100,reported_positive,14100
+2020,Jacksonville Jaguars,2,,blank_in_PFR_table,
+2020,Jacksonville Jaguars,3,16563,reported_positive,16563
+2020,Jacksonville Jaguars,4,6243,reported_positive,6243
+2020,Jacksonville Jaguars,5,12413,reported_positive,12413
+2020,Jacksonville Jaguars,6,14513,reported_positive,14513
+2020,Jacksonville Jaguars,7,,blank_in_PFR_table,
+2020,Jacksonville Jaguars,8,Bye,bye,
+2020,Jacksonville Jaguars,9,15668,reported_positive,15668
+2020,Jacksonville Jaguars,10,,blank_in_PFR_table,
+2020,Jacksonville Jaguars,11,17244,reported_positive,17244
+2020,Jacksonville Jaguars,12,15926,reported_positive,15926
+2020,Jacksonville Jaguars,13,,blank_in_PFR_table,
+2020,Jacksonville Jaguars,14,15896,reported_positive,15896
+2020,Jacksonville Jaguars,15,,blank_in_PFR_table,
+2020,Jacksonville Jaguars,16,17445,reported_positive,17445
+2020,Jacksonville Jaguars,17,9976,reported_positive,9976
+2020,Kansas City Chiefs,1,15895,reported_positive,15895
+2020,Kansas City Chiefs,2,,blank_in_PFR_table,
+2020,Kansas City Chiefs,3,,blank_in_PFR_table,
+2020,Kansas City Chiefs,4,12729,reported_positive,12729
+2020,Kansas City Chiefs,5,13311,reported_positive,13311
+2020,Kansas City Chiefs,6,,blank_in_PFR_table,
+2020,Kansas City Chiefs,7,5314,reported_positive,5314
+2020,Kansas City Chiefs,8,11932,reported_positive,11932
+2020,Kansas City Chiefs,9,12073,reported_positive,12073
+2020,Kansas City Chiefs,10,Bye,bye,
+2020,Kansas City Chiefs,11,,blank_in_PFR_table,
+2020,Kansas City Chiefs,12,15950,reported_positive,15950
+2020,Kansas City Chiefs,13,12578,reported_positive,12578
+2020,Kansas City Chiefs,14,13057,reported_positive,13057
+2020,Kansas City Chiefs,15,3000,reported_positive,3000
+2020,Kansas City Chiefs,16,13470,reported_positive,13470
+2020,Kansas City Chiefs,17,13240,reported_positive,13240
+2020,Las Vegas Raiders,1,,blank_in_PFR_table,
+2020,Las Vegas Raiders,2,,blank_in_PFR_table,
+2020,Las Vegas Raiders,3,,blank_in_PFR_table,
+2020,Las Vegas Raiders,4,,blank_in_PFR_table,
+2020,Las Vegas Raiders,5,13311,reported_positive,13311
+2020,Las Vegas Raiders,6,Bye,bye,
+2020,Las Vegas Raiders,7,,blank_in_PFR_table,
+2020,Las Vegas Raiders,8,10972,reported_positive,10972
+2020,Las Vegas Raiders,9,,blank_in_PFR_table,
+2020,Las Vegas Raiders,10,,blank_in_PFR_table,
+2020,Las Vegas Raiders,11,,blank_in_PFR_table,
+2020,Las Vegas Raiders,12,9124,reported_positive,9124
+2020,Las Vegas Raiders,13,,blank_in_PFR_table,
+2020,Las Vegas Raiders,14,,blank_in_PFR_table,
+2020,Las Vegas Raiders,15,,blank_in_PFR_table,
+2020,Las Vegas Raiders,16,,blank_in_PFR_table,
+2020,Las Vegas Raiders,17,,blank_in_PFR_table,
+2020,Los Angeles Chargers,1,,blank_in_PFR_table,
+2020,Los Angeles Chargers,2,,blank_in_PFR_table,
+2020,Los Angeles Chargers,3,,blank_in_PFR_table,
+2020,Los Angeles Chargers,4,6383,reported_positive,6383
+2020,Los Angeles Chargers,5,749,reported_positive,749
+2020,Los Angeles Chargers,6,Bye,bye,
+2020,Los Angeles Chargers,7,,blank_in_PFR_table,
+2020,Los Angeles Chargers,8,5231,reported_positive,5231
+2020,Los Angeles Chargers,9,,blank_in_PFR_table,
+2020,Los Angeles Chargers,10,12751,reported_positive,12751
+2020,Los Angeles Chargers,11,,blank_in_PFR_table,
+2020,Los Angeles Chargers,12,,blank_in_PFR_table,
+2020,Los Angeles Chargers,13,,blank_in_PFR_table,
+2020,Los Angeles Chargers,14,,blank_in_PFR_table,
+2020,Los Angeles Chargers,15,,blank_in_PFR_table,
+2020,Los Angeles Chargers,16,,blank_in_PFR_table,
+2020,Los Angeles Chargers,17,13240,reported_positive,13240
+2020,Los Angeles Rams,1,,blank_in_PFR_table,
+2020,Los Angeles Rams,2,,blank_in_PFR_table,
+2020,Los Angeles Rams,3,,blank_in_PFR_table,
+2020,Los Angeles Rams,4,,blank_in_PFR_table,
+2020,Los Angeles Rams,5,,blank_in_PFR_table,
+2020,Los Angeles Rams,6,,blank_in_PFR_table,
+2020,Los Angeles Rams,7,,blank_in_PFR_table,
+2020,Los Angeles Rams,8,12397,reported_positive,12397
+2020,Los Angeles Rams,9,Bye,bye,
+2020,Los Angeles Rams,10,,blank_in_PFR_table,
+2020,Los Angeles Rams,11,15730,reported_positive,15730
+2020,Los Angeles Rams,12,,blank_in_PFR_table,
+2020,Los Angeles Rams,13,,blank_in_PFR_table,
+2020,Los Angeles Rams,14,,blank_in_PFR_table,
+2020,Los Angeles Rams,15,,blank_in_PFR_table,
+2020,Los Angeles Rams,16,,blank_in_PFR_table,
+2020,Los Angeles Rams,17,,blank_in_PFR_table,
+2020,Miami Dolphins,1,,blank_in_PFR_table,
+2020,Miami Dolphins,2,11075,reported_positive,11075
+2020,Miami Dolphins,3,16563,reported_positive,16563
+2020,Miami Dolphins,4,12369,reported_positive,12369
+2020,Miami Dolphins,5,,blank_in_PFR_table,
+2020,Miami Dolphins,6,10772,reported_positive,10772
+2020,Miami Dolphins,7,Bye,bye,
+2020,Miami Dolphins,8,12397,reported_positive,12397
+2020,Miami Dolphins,9,4200,reported_positive,4200
+2020,Miami Dolphins,10,12751,reported_positive,12751
+2020,Miami Dolphins,11,5351,reported_positive,5351
+2020,Miami Dolphins,12,,blank_in_PFR_table,
+2020,Miami Dolphins,13,12577,reported_positive,12577
+2020,Miami Dolphins,14,13057,reported_positive,13057
+2020,Miami Dolphins,15,13354,reported_positive,13354
+2020,Miami Dolphins,16,,blank_in_PFR_table,
+2020,Miami Dolphins,17,,blank_in_PFR_table,
+2020,Minnesota Vikings,1,,blank_in_PFR_table,
+2020,Minnesota Vikings,2,2500,reported_positive,2500
+2020,Minnesota Vikings,3,,blank_in_PFR_table,
+2020,Minnesota Vikings,4,12102,reported_positive,12102
+2020,Minnesota Vikings,5,,blank_in_PFR_table,
+2020,Minnesota Vikings,6,,blank_in_PFR_table,
+2020,Minnesota Vikings,7,Bye,bye,
+2020,Minnesota Vikings,8,,blank_in_PFR_table,
+2020,Minnesota Vikings,9,,blank_in_PFR_table,
+2020,Minnesota Vikings,10,,blank_in_PFR_table,
+2020,Minnesota Vikings,11,,blank_in_PFR_table,
+2020,Minnesota Vikings,12,,blank_in_PFR_table,
+2020,Minnesota Vikings,13,,blank_in_PFR_table,
+2020,Minnesota Vikings,14,16031,reported_positive,16031
+2020,Minnesota Vikings,15,,blank_in_PFR_table,
+2020,Minnesota Vikings,16,3000,reported_positive,3000
+2020,Minnesota Vikings,17,,blank_in_PFR_table,
+2020,New England Patriots,1,,blank_in_PFR_table,
+2020,New England Patriots,2,,blank_in_PFR_table,
+2020,New England Patriots,3,,blank_in_PFR_table,
+2020,New England Patriots,4,12729,reported_positive,12729
+2020,New England Patriots,5,Bye,bye,
+2020,New England Patriots,6,,blank_in_PFR_table,
+2020,New England Patriots,7,,blank_in_PFR_table,
+2020,New England Patriots,8,,blank_in_PFR_table,
+2020,New England Patriots,9,,blank_in_PFR_table,
+2020,New England Patriots,10,,blank_in_PFR_table,
+2020,New England Patriots,11,12503,reported_positive,12503
+2020,New England Patriots,12,,blank_in_PFR_table,
+2020,New England Patriots,13,,blank_in_PFR_table,
+2020,New England Patriots,14,,blank_in_PFR_table,
+2020,New England Patriots,15,13354,reported_positive,13354
+2020,New England Patriots,16,,blank_in_PFR_table,
+2020,New England Patriots,17,,blank_in_PFR_table,
+2020,New Orleans Saints,1,,blank_in_PFR_table,
+2020,New Orleans Saints,2,,blank_in_PFR_table,
+2020,New Orleans Saints,3,748,reported_positive,748
+2020,New Orleans Saints,4,,blank_in_PFR_table,
+2020,New Orleans Saints,5,749,reported_positive,749
+2020,New Orleans Saints,6,Bye,bye,
+2020,New Orleans Saints,7,3000,reported_positive,3000
+2020,New Orleans Saints,8,,blank_in_PFR_table,
+2020,New Orleans Saints,9,15740,reported_positive,15740
+2020,New Orleans Saints,10,5979,reported_positive,5979
+2020,New Orleans Saints,11,6000,reported_positive,6000
+2020,New Orleans Saints,12,,blank_in_PFR_table,
+2020,New Orleans Saints,13,8713,reported_positive,8713
+2020,New Orleans Saints,14,,blank_in_PFR_table,
+2020,New Orleans Saints,15,3000,reported_positive,3000
+2020,New Orleans Saints,16,3000,reported_positive,3000
+2020,New Orleans Saints,17,1500,reported_positive,1500
+2020,New York Giants,1,,blank_in_PFR_table,
+2020,New York Giants,2,,blank_in_PFR_table,
+2020,New York Giants,3,,blank_in_PFR_table,
+2020,New York Giants,4,,blank_in_PFR_table,
+2020,New York Giants,5,25147,reported_positive,25147
+2020,New York Giants,6,,blank_in_PFR_table,
+2020,New York Giants,7,,blank_in_PFR_table,
+2020,New York Giants,8,,blank_in_PFR_table,
+2020,New York Giants,9,3000,reported_positive,3000
+2020,New York Giants,10,,blank_in_PFR_table,
+2020,New York Giants,11,Bye,bye,
+2020,New York Giants,12,10208,reported_positive,10208
+2020,New York Giants,13,,blank_in_PFR_table,
+2020,New York Giants,14,,blank_in_PFR_table,
+2020,New York Giants,15,,blank_in_PFR_table,
+2020,New York Giants,16,,blank_in_PFR_table,
+2020,New York Giants,17,,blank_in_PFR_table,
+2020,New York Jets,1,,blank_in_PFR_table,
+2020,New York Jets,2,,blank_in_PFR_table,
+2020,New York Jets,3,7480,reported_positive,7480
+2020,New York Jets,4,,blank_in_PFR_table,
+2020,New York Jets,5,,blank_in_PFR_table,
+2020,New York Jets,6,10772,reported_positive,10772
+2020,New York Jets,7,,blank_in_PFR_table,
+2020,New York Jets,8,11932,reported_positive,11932
+2020,New York Jets,9,,blank_in_PFR_table,
+2020,New York Jets,10,Bye,bye,
+2020,New York Jets,11,,blank_in_PFR_table,
+2020,New York Jets,12,,blank_in_PFR_table,
+2020,New York Jets,13,,blank_in_PFR_table,
+2020,New York Jets,14,,blank_in_PFR_table,
+2020,New York Jets,15,,blank_in_PFR_table,
+2020,New York Jets,16,,blank_in_PFR_table,
+2020,New York Jets,17,,blank_in_PFR_table,
+2020,Philadelphia Eagles,1,,blank_in_PFR_table,
+2020,Philadelphia Eagles,2,,blank_in_PFR_table,
+2020,Philadelphia Eagles,3,,blank_in_PFR_table,
+2020,Philadelphia Eagles,4,,blank_in_PFR_table,
+2020,Philadelphia Eagles,5,4708,reported_positive,4708
+2020,Philadelphia Eagles,6,,blank_in_PFR_table,
+2020,Philadelphia Eagles,7,,blank_in_PFR_table,
+2020,Philadelphia Eagles,8,,blank_in_PFR_table,
+2020,Philadelphia Eagles,9,Bye,bye,
+2020,Philadelphia Eagles,10,,blank_in_PFR_table,
+2020,Philadelphia Eagles,11,11133,reported_positive,11133
+2020,Philadelphia Eagles,12,,blank_in_PFR_table,
+2020,Philadelphia Eagles,13,,blank_in_PFR_table,
+2020,Philadelphia Eagles,14,,blank_in_PFR_table,
+2020,Philadelphia Eagles,15,,blank_in_PFR_table,
+2020,Philadelphia Eagles,16,30131,reported_positive,30131
+2020,Philadelphia Eagles,17,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,1,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,2,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,3,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,4,Bye,bye,
+2020,Pittsburgh Steelers,5,4708,reported_positive,4708
+2020,Pittsburgh Steelers,6,5260,reported_positive,5260
+2020,Pittsburgh Steelers,7,10355,reported_positive,10355
+2020,Pittsburgh Steelers,8,4345,reported_positive,4345
+2020,Pittsburgh Steelers,9,31700,reported_positive,31700
+2020,Pittsburgh Steelers,10,5909,reported_positive,5909
+2020,Pittsburgh Steelers,11,17244,reported_positive,17244
+2020,Pittsburgh Steelers,12,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,13,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,14,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,15,10249,reported_positive,10249
+2020,Pittsburgh Steelers,16,,blank_in_PFR_table,
+2020,Pittsburgh Steelers,17,11989,reported_positive,11989
+2020,San Francisco 49ers,1,,blank_in_PFR_table,
+2020,San Francisco 49ers,2,,blank_in_PFR_table,
+2020,San Francisco 49ers,3,,blank_in_PFR_table,
+2020,San Francisco 49ers,4,,blank_in_PFR_table,
+2020,San Francisco 49ers,5,,blank_in_PFR_table,
+2020,San Francisco 49ers,6,,blank_in_PFR_table,
+2020,San Francisco 49ers,7,,blank_in_PFR_table,
+2020,San Francisco 49ers,8,,blank_in_PFR_table,
+2020,San Francisco 49ers,9,,blank_in_PFR_table,
+2020,San Francisco 49ers,10,5979,reported_positive,5979
+2020,San Francisco 49ers,11,Bye,bye,
+2020,San Francisco 49ers,12,,blank_in_PFR_table,
+2020,San Francisco 49ers,13,,blank_in_PFR_table,
+2020,San Francisco 49ers,14,,blank_in_PFR_table,
+2020,San Francisco 49ers,15,30092,reported_positive,30092
+2020,San Francisco 49ers,16,,blank_in_PFR_table,
+2020,San Francisco 49ers,17,,blank_in_PFR_table,
+2020,Seattle Seahawks,1,,blank_in_PFR_table,
+2020,Seattle Seahawks,2,,blank_in_PFR_table,
+2020,Seattle Seahawks,3,,blank_in_PFR_table,
+2020,Seattle Seahawks,4,12369,reported_positive,12369
+2020,Seattle Seahawks,5,,blank_in_PFR_table,
+2020,Seattle Seahawks,6,Bye,bye,
+2020,Seattle Seahawks,7,1200,reported_positive,1200
+2020,Seattle Seahawks,8,,blank_in_PFR_table,
+2020,Seattle Seahawks,9,,blank_in_PFR_table,
+2020,Seattle Seahawks,10,,blank_in_PFR_table,
+2020,Seattle Seahawks,11,,blank_in_PFR_table,
+2020,Seattle Seahawks,12,,blank_in_PFR_table,
+2020,Seattle Seahawks,13,,blank_in_PFR_table,
+2020,Seattle Seahawks,14,,blank_in_PFR_table,
+2020,Seattle Seahawks,15,,blank_in_PFR_table,
+2020,Seattle Seahawks,16,,blank_in_PFR_table,
+2020,Seattle Seahawks,17,,blank_in_PFR_table,
+2020,Tampa Bay Buccaneers,1,,blank_in_PFR_table,
+2020,Tampa Bay Buccaneers,2,,blank_in_PFR_table,
+2020,Tampa Bay Buccaneers,3,5226,reported_positive,5226
+2020,Tampa Bay Buccaneers,4,6383,reported_positive,6383
+2020,Tampa Bay Buccaneers,5,,blank_in_PFR_table,
+2020,Tampa Bay Buccaneers,6,15540,reported_positive,15540
+2020,Tampa Bay Buccaneers,7,,blank_in_PFR_table,
+2020,Tampa Bay Buccaneers,8,,blank_in_PFR_table,
+2020,Tampa Bay Buccaneers,9,15740,reported_positive,15740
+2020,Tampa Bay Buccaneers,10,5815,reported_positive,5815
+2020,Tampa Bay Buccaneers,11,15730,reported_positive,15730
+2020,Tampa Bay Buccaneers,12,15950,reported_positive,15950
+2020,Tampa Bay Buccaneers,13,Bye,bye,
+2020,Tampa Bay Buccaneers,14,16031,reported_positive,16031
+2020,Tampa Bay Buccaneers,15,10703,reported_positive,10703
+2020,Tampa Bay Buccaneers,16,,blank_in_PFR_table,
+2020,Tampa Bay Buccaneers,17,16009,reported_positive,16009
+2020,Tennessee Titans,1,,blank_in_PFR_table,
+2020,Tennessee Titans,2,,blank_in_PFR_table,
+2020,Tennessee Titans,3,,blank_in_PFR_table,
+2020,Tennessee Titans,4,Bye,bye,
+2020,Tennessee Titans,5,8403,reported_positive,8403
+2020,Tennessee Titans,6,10166,reported_positive,10166
+2020,Tennessee Titans,7,10355,reported_positive,10355
+2020,Tennessee Titans,8,9712,reported_positive,9712
+2020,Tennessee Titans,9,13871,reported_positive,13871
+2020,Tennessee Titans,10,13949,reported_positive,13949
+2020,Tennessee Titans,11,,blank_in_PFR_table,
+2020,Tennessee Titans,12,12464,reported_positive,12464
+2020,Tennessee Titans,13,13986,reported_positive,13986
+2020,Tennessee Titans,14,15896,reported_positive,15896
+2020,Tennessee Titans,15,13797,reported_positive,13797
+2020,Tennessee Titans,16,,blank_in_PFR_table,
+2020,Tennessee Titans,17,12504,reported_positive,12504
+2020,Washington Football Team,1,,blank_in_PFR_table,
+2020,Washington Football Team,2,,blank_in_PFR_table,
+2020,Washington Football Team,3,6000,reported_positive,6000
+2020,Washington Football Team,4,,blank_in_PFR_table,
+2020,Washington Football Team,5,,blank_in_PFR_table,
+2020,Washington Football Team,6,,blank_in_PFR_table,
+2020,Washington Football Team,7,,blank_in_PFR_table,
+2020,Washington Football Team,8,Bye,bye,
+2020,Washington Football Team,9,3000,reported_positive,3000
+2020,Washington Football Team,10,,blank_in_PFR_table,
+2020,Washington Football Team,11,,blank_in_PFR_table,
+2020,Washington Football Team,12,30048,reported_positive,30048
+2020,Washington Football Team,13,,blank_in_PFR_table,
+2020,Washington Football Team,14,,blank_in_PFR_table,
+2020,Washington Football Team,15,,blank_in_PFR_table,
+2020,Washington Football Team,16,,blank_in_PFR_table,
+2020,Washington Football Team,17,,blank_in_PFR_table,

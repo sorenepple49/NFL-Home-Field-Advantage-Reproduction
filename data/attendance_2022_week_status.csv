@@ -1,0 +1,577 @@
+season,team,week,status,original_value,attendance
+2022,Arizona Cardinals,1,played,63697,63697
+2022,Arizona Cardinals,2,played,61707,61707
+2022,Arizona Cardinals,3,played,63243,63243
+2022,Arizona Cardinals,4,played,69810,69810
+2022,Arizona Cardinals,5,played,63919,63919
+2022,Arizona Cardinals,6,played,68867,68867
+2022,Arizona Cardinals,7,played,63290,63290
+2022,Arizona Cardinals,8,played,66742,66742
+2022,Arizona Cardinals,9,played,63982,63982
+2022,Arizona Cardinals,10,played,71752,71752
+2022,Arizona Cardinals,11,played,78427,78427
+2022,Arizona Cardinals,12,played,63628,63628
+2022,Arizona Cardinals,13,bye,Bye,
+2022,Arizona Cardinals,14,played,63251,63251
+2022,Arizona Cardinals,15,played,75179,75179
+2022,Arizona Cardinals,16,played,63393,63393
+2022,Arizona Cardinals,17,played,69269,69269
+2022,Arizona Cardinals,18,played,71638,71638
+2022,Atlanta Falcons,1,played,70078,70078
+2022,Atlanta Falcons,2,played,71802,71802
+2022,Atlanta Falcons,3,played,68773,68773
+2022,Atlanta Falcons,4,played,69435,69435
+2022,Atlanta Falcons,5,played,68299,68299
+2022,Atlanta Falcons,6,played,69813,69813
+2022,Atlanta Falcons,7,played,66158,66158
+2022,Atlanta Falcons,8,played,68996,68996
+2022,Atlanta Falcons,9,played,69299,69299
+2022,Atlanta Falcons,10,played,72029,72029
+2022,Atlanta Falcons,11,played,69757,69757
+2022,Atlanta Falcons,12,played,53864,53864
+2022,Atlanta Falcons,13,played,70325,70325
+2022,Atlanta Falcons,14,bye,Bye,
+2022,Atlanta Falcons,15,played,70041,70041
+2022,Atlanta Falcons,16,played,70467,70467
+2022,Atlanta Falcons,17,played,69269,69269
+2022,Atlanta Falcons,18,played,69276,69276
+2022,Baltimore Ravens,1,played,78827,78827
+2022,Baltimore Ravens,2,played,70582,70582
+2022,Baltimore Ravens,3,played,65878,65878
+2022,Baltimore Ravens,4,played,70494,70494
+2022,Baltimore Ravens,5,played,70548,70548
+2022,Baltimore Ravens,6,played,78019,78019
+2022,Baltimore Ravens,7,played,70461,70461
+2022,Baltimore Ravens,8,played,68912,68912
+2022,Baltimore Ravens,9,played,70010,70010
+2022,Baltimore Ravens,10,bye,Bye,
+2022,Baltimore Ravens,11,played,70677,70677
+2022,Baltimore Ravens,12,played,59560,59560
+2022,Baltimore Ravens,13,played,70443,70443
+2022,Baltimore Ravens,14,played,66326,66326
+2022,Baltimore Ravens,15,played,67431,67431
+2022,Baltimore Ravens,16,played,70467,70467
+2022,Baltimore Ravens,17,played,71042,71042
+2022,Baltimore Ravens,18,played,65849,65849
+2022,Buffalo Bills,1,played,73846,73846
+2022,Buffalo Bills,2,played,70683,70683
+2022,Buffalo Bills,3,played,66206,66206
+2022,Buffalo Bills,4,played,70494,70494
+2022,Buffalo Bills,5,played,70764,70764
+2022,Buffalo Bills,6,played,73586,73586
+2022,Buffalo Bills,7,bye,Bye,
+2022,Buffalo Bills,8,played,70863,70863
+2022,Buffalo Bills,9,played,83135,83135
+2022,Buffalo Bills,10,played,70844,70844
+2022,Buffalo Bills,11,played,52146,52146
+2022,Buffalo Bills,12,played,66553,66553
+2022,Buffalo Bills,13,played,65878,65878
+2022,Buffalo Bills,14,played,70603,70603
+2022,Buffalo Bills,15,played,70794,70794
+2022,Buffalo Bills,16,played,59929,59929
+2022,Buffalo Bills,17,canceled_no_contest,Bye,
+2022,Buffalo Bills,18,played,70753,70753
+2022,Carolina Panthers,1,played,72205,72205
+2022,Carolina Panthers,2,played,73843,73843
+2022,Carolina Panthers,3,played,70496,70496
+2022,Carolina Panthers,4,played,69810,69810
+2022,Carolina Panthers,5,played,72321,72321
+2022,Carolina Panthers,6,played,71482,71482
+2022,Carolina Panthers,7,played,71941,71941
+2022,Carolina Panthers,8,played,68996,68996
+2022,Carolina Panthers,9,played,66160,66160
+2022,Carolina Panthers,10,played,72029,72029
+2022,Carolina Panthers,11,played,70677,70677
+2022,Carolina Panthers,12,played,70644,70644
+2022,Carolina Panthers,13,bye,Bye,
+2022,Carolina Panthers,14,played,68672,68672
+2022,Carolina Panthers,15,played,73548,73548
+2022,Carolina Panthers,16,played,69173,69173
+2022,Carolina Panthers,17,played,69298,69298
+2022,Carolina Panthers,18,played,70118,70118
+2022,Chicago Bears,1,played,62159,62159
+2022,Chicago Bears,2,played,78350,78350
+2022,Chicago Bears,3,played,60592,60592
+2022,Chicago Bears,4,played,74044,74044
+2022,Chicago Bears,5,played,66929,66929
+2022,Chicago Bears,6,played,61873,61873
+2022,Chicago Bears,7,played,65878,65878
+2022,Chicago Bears,8,played,93767,93767
+2022,Chicago Bears,9,played,62377,62377
+2022,Chicago Bears,10,played,61817,61817
+2022,Chicago Bears,11,played,69757,69757
+2022,Chicago Bears,12,played,77963,77963
+2022,Chicago Bears,13,played,61233,61233
+2022,Chicago Bears,14,bye,Bye,
+2022,Chicago Bears,15,played,48423,48423
+2022,Chicago Bears,16,played,59929,59929
+2022,Chicago Bears,17,played,66169,66169
+2022,Chicago Bears,18,played,60007,60007
+2022,Cincinnati Bengals,1,played,65841,65841
+2022,Cincinnati Bengals,2,played,92944,92944
+2022,Cincinnati Bengals,3,played,73708,73708
+2022,Cincinnati Bengals,4,played,67260,67260
+2022,Cincinnati Bengals,5,played,70548,70548
+2022,Cincinnati Bengals,6,played,70004,70004
+2022,Cincinnati Bengals,7,played,66158,66158
+2022,Cincinnati Bengals,8,played,67431,67431
+2022,Cincinnati Bengals,9,played,66160,66160
+2022,Cincinnati Bengals,10,bye,Bye,
+2022,Cincinnati Bengals,11,played,66401,66401
+2022,Cincinnati Bengals,12,played,69441,69441
+2022,Cincinnati Bengals,13,played,66243,66243
+2022,Cincinnati Bengals,14,played,66222,66222
+2022,Cincinnati Bengals,15,played,69305,69305
+2022,Cincinnati Bengals,16,played,65878,65878
+2022,Cincinnati Bengals,17,canceled_no_contest,Bye,
+2022,Cincinnati Bengals,18,played,65849,65849
+2022,Cleveland Browns,1,played,72205,72205
+2022,Cleveland Browns,2,played,67431,67431
+2022,Cleveland Browns,3,played,67431,67431
+2022,Cleveland Browns,4,played,69435,69435
+2022,Cleveland Browns,5,played,67431,67431
+2022,Cleveland Browns,6,played,67431,67431
+2022,Cleveland Browns,7,played,70461,70461
+2022,Cleveland Browns,8,played,67431,67431
+2022,Cleveland Browns,9,bye,Bye,
+2022,Cleveland Browns,10,played,66563,66563
+2022,Cleveland Browns,11,played,52146,52146
+2022,Cleveland Browns,12,played,67431,67431
+2022,Cleveland Browns,13,played,66523,66523
+2022,Cleveland Browns,14,played,66222,66222
+2022,Cleveland Browns,15,played,67431,67431
+2022,Cleveland Browns,16,played,67431,67431
+2022,Cleveland Browns,17,played,50827,50827
+2022,Cleveland Browns,18,played,65019,65019
+2022,Dallas Cowboys,1,played,93797,93797
+2022,Dallas Cowboys,2,played,92944,92944
+2022,Dallas Cowboys,3,played,79445,79445
+2022,Dallas Cowboys,4,played,92946,92946
+2022,Dallas Cowboys,5,played,74154,74154
+2022,Dallas Cowboys,6,played,69879,69879
+2022,Dallas Cowboys,7,played,93487,93487
+2022,Dallas Cowboys,8,played,93767,93767
+2022,Dallas Cowboys,9,bye,Bye,
+2022,Dallas Cowboys,10,played,78433,78433
+2022,Dallas Cowboys,11,played,65304,65304
+2022,Dallas Cowboys,12,played,93568,93568
+2022,Dallas Cowboys,13,played,93086,93086
+2022,Dallas Cowboys,14,played,93843,93843
+2022,Dallas Cowboys,15,played,69050,69050
+2022,Dallas Cowboys,16,played,93754,93754
+2022,Dallas Cowboys,17,played,69292,69292
+2022,Dallas Cowboys,18,played,62814,62814
+2022,Denver Broncos,1,played,68965,68965
+2022,Denver Broncos,2,played,76191,76191
+2022,Denver Broncos,3,played,77021,77021
+2022,Denver Broncos,4,played,62332,62332
+2022,Denver Broncos,5,played,76667,76667
+2022,Denver Broncos,6,played,70240,70240
+2022,Denver Broncos,7,played,76624,76624
+2022,Denver Broncos,8,played,86215,86215
+2022,Denver Broncos,9,bye,Bye,
+2022,Denver Broncos,10,played,69240,69240
+2022,Denver Broncos,11,played,76056,76056
+2022,Denver Broncos,12,played,70644,70644
+2022,Denver Broncos,13,played,70443,70443
+2022,Denver Broncos,14,played,76072,76072
+2022,Denver Broncos,15,played,75179,75179
+2022,Denver Broncos,16,played,71525,71525
+2022,Denver Broncos,17,played,73571,73571
+2022,Denver Broncos,18,played,74035,74035
+2022,Detroit Lions,1,played,64537,64537
+2022,Detroit Lions,2,played,57687,57687
+2022,Detroit Lions,3,played,66638,66638
+2022,Detroit Lions,4,played,63920,63920
+2022,Detroit Lions,5,played,65878,65878
+2022,Detroit Lions,6,bye,Bye,
+2022,Detroit Lions,7,played,93487,93487
+2022,Detroit Lions,8,played,61447,61447
+2022,Detroit Lions,9,played,63379,63379
+2022,Detroit Lions,10,played,61817,61817
+2022,Detroit Lions,11,played,76267,76267
+2022,Detroit Lions,12,played,66553,66553
+2022,Detroit Lions,13,played,60743,60743
+2022,Detroit Lions,14,played,66374,66374
+2022,Detroit Lions,15,played,75076,75076
+2022,Detroit Lions,16,played,69173,69173
+2022,Detroit Lions,17,played,66169,66169
+2022,Detroit Lions,18,played,78191,78191
+2022,Green Bay Packers,1,played,66959,66959
+2022,Green Bay Packers,2,played,78350,78350
+2022,Green Bay Packers,3,played,69197,69197
+2022,Green Bay Packers,4,played,78317,78317
+2022,Green Bay Packers,5,played,61024,61024
+2022,Green Bay Packers,6,played,78343,78343
+2022,Green Bay Packers,7,played,60427,60427
+2022,Green Bay Packers,8,played,70863,70863
+2022,Green Bay Packers,9,played,63379,63379
+2022,Green Bay Packers,10,played,78433,78433
+2022,Green Bay Packers,11,played,77506,77506
+2022,Green Bay Packers,12,played,69879,69879
+2022,Green Bay Packers,13,played,61233,61233
+2022,Green Bay Packers,14,bye,Bye,
+2022,Green Bay Packers,15,played,77269,77269
+2022,Green Bay Packers,16,played,66328,66328
+2022,Green Bay Packers,17,played,78190,78190
+2022,Green Bay Packers,18,played,78191,78191
+2022,Houston Texans,1,played,69415,69415
+2022,Houston Texans,2,played,76191,76191
+2022,Houston Texans,3,played,60592,60592
+2022,Houston Texans,4,played,69071,69071
+2022,Houston Texans,5,played,60018,60018
+2022,Houston Texans,6,bye,Bye,
+2022,Houston Texans,7,played,61228,61228
+2022,Houston Texans,8,played,68467,68467
+2022,Houston Texans,9,played,68831,68831
+2022,Houston Texans,10,played,71615,71615
+2022,Houston Texans,11,played,65865,65865
+2022,Houston Texans,12,played,66205,66205
+2022,Houston Texans,13,played,66523,66523
+2022,Houston Texans,14,played,93843,93843
+2022,Houston Texans,15,played,70541,70541
+2022,Houston Texans,16,played,66634,66634
+2022,Houston Texans,17,played,64581,64581
+2022,Houston Texans,18,played,63655,63655
+2022,Indianapolis Colts,1,played,69415,69415
+2022,Indianapolis Colts,2,played,58360,58360
+2022,Indianapolis Colts,3,played,65975,65975
+2022,Indianapolis Colts,4,played,65781,65781
+2022,Indianapolis Colts,5,played,76667,76667
+2022,Indianapolis Colts,6,played,65749,65749
+2022,Indianapolis Colts,7,played,69459,69459
+2022,Indianapolis Colts,8,played,65515,65515
+2022,Indianapolis Colts,9,played,65878,65878
+2022,Indianapolis Colts,10,played,62197,62197
+2022,Indianapolis Colts,11,played,66241,66241
+2022,Indianapolis Colts,12,played,65982,65982
+2022,Indianapolis Colts,13,played,93086,93086
+2022,Indianapolis Colts,14,bye,Bye,
+2022,Indianapolis Colts,15,played,66801,66801
+2022,Indianapolis Colts,16,played,65576,65576
+2022,Indianapolis Colts,17,played,77399,77399
+2022,Indianapolis Colts,18,played,63655,63655
+2022,Jacksonville Jaguars,1,played,58192,58192
+2022,Jacksonville Jaguars,2,played,58360,58360
+2022,Jacksonville Jaguars,3,played,67964,67964
+2022,Jacksonville Jaguars,4,played,69879,69879
+2022,Jacksonville Jaguars,5,played,60018,60018
+2022,Jacksonville Jaguars,6,played,65749,65749
+2022,Jacksonville Jaguars,7,played,65664,65664
+2022,Jacksonville Jaguars,8,played,86215,86215
+2022,Jacksonville Jaguars,9,played,62758,62758
+2022,Jacksonville Jaguars,10,played,73493,73493
+2022,Jacksonville Jaguars,11,bye,Bye,
+2022,Jacksonville Jaguars,12,played,59560,59560
+2022,Jacksonville Jaguars,13,played,60743,60743
+2022,Jacksonville Jaguars,14,played,68409,68409
+2022,Jacksonville Jaguars,15,played,69050,69050
+2022,Jacksonville Jaguars,16,played,70043,70043
+2022,Jacksonville Jaguars,17,played,64581,64581
+2022,Jacksonville Jaguars,18,played,70050,70050
+2022,Kansas City Chiefs,1,played,63697,63697
+2022,Kansas City Chiefs,2,played,73461,73461
+2022,Kansas City Chiefs,3,played,65975,65975
+2022,Kansas City Chiefs,4,played,68348,68348
+2022,Kansas City Chiefs,5,played,73523,73523
+2022,Kansas City Chiefs,6,played,73586,73586
+2022,Kansas City Chiefs,7,played,71746,71746
+2022,Kansas City Chiefs,8,bye,Bye,
+2022,Kansas City Chiefs,9,played,73475,73475
+2022,Kansas City Chiefs,10,played,73493,73493
+2022,Kansas City Chiefs,11,played,70240,70240
+2022,Kansas City Chiefs,12,played,73557,73557
+2022,Kansas City Chiefs,13,played,66243,66243
+2022,Kansas City Chiefs,14,played,76072,76072
+2022,Kansas City Chiefs,15,played,70541,70541
+2022,Kansas City Chiefs,16,played,73331,73331
+2022,Kansas City Chiefs,17,played,73571,73571
+2022,Kansas City Chiefs,18,played,62136,62136
+2022,Las Vegas Raiders,1,played,70240,70240
+2022,Las Vegas Raiders,2,played,61707,61707
+2022,Las Vegas Raiders,3,played,68649,68649
+2022,Las Vegas Raiders,4,played,62332,62332
+2022,Las Vegas Raiders,5,played,73523,73523
+2022,Las Vegas Raiders,6,bye,Bye,
+2022,Las Vegas Raiders,7,played,61228,61228
+2022,Las Vegas Raiders,8,played,70009,70009
+2022,Las Vegas Raiders,9,played,62758,62758
+2022,Las Vegas Raiders,10,played,62197,62197
+2022,Las Vegas Raiders,11,played,76056,76056
+2022,Las Vegas Raiders,12,played,68849,68849
+2022,Las Vegas Raiders,13,played,62123,62123
+2022,Las Vegas Raiders,14,played,74738,74738
+2022,Las Vegas Raiders,15,played,62273,62273
+2022,Las Vegas Raiders,16,played,64761,64761
+2022,Las Vegas Raiders,17,played,62367,62367
+2022,Las Vegas Raiders,18,played,62136,62136
+2022,Los Angeles Chargers,1,played,70240,70240
+2022,Los Angeles Chargers,2,played,73461,73461
+2022,Los Angeles Chargers,3,played,67964,67964
+2022,Los Angeles Chargers,4,played,69071,69071
+2022,Los Angeles Chargers,5,played,67431,67431
+2022,Los Angeles Chargers,6,played,70240,70240
+2022,Los Angeles Chargers,7,played,70240,70240
+2022,Los Angeles Chargers,8,bye,Bye,
+2022,Los Angeles Chargers,9,played,69299,69299
+2022,Los Angeles Chargers,10,played,71709,71709
+2022,Los Angeles Chargers,11,played,70240,70240
+2022,Los Angeles Chargers,12,played,63628,63628
+2022,Los Angeles Chargers,13,played,62123,62123
+2022,Los Angeles Chargers,14,played,70240,70240
+2022,Los Angeles Chargers,15,played,70240,70240
+2022,Los Angeles Chargers,16,played,65576,65576
+2022,Los Angeles Chargers,17,played,70240,70240
+2022,Los Angeles Chargers,18,played,74035,74035
+2022,Los Angeles Rams,1,played,73846,73846
+2022,Los Angeles Rams,2,played,71802,71802
+2022,Los Angeles Rams,3,played,63243,63243
+2022,Los Angeles Rams,4,played,71597,71597
+2022,Los Angeles Rams,5,played,74154,74154
+2022,Los Angeles Rams,6,played,71482,71482
+2022,Los Angeles Rams,7,bye,Bye,
+2022,Los Angeles Rams,8,played,73505,73505
+2022,Los Angeles Rams,9,played,69019,69019
+2022,Los Angeles Rams,10,played,71752,71752
+2022,Los Angeles Rams,11,played,70025,70025
+2022,Los Angeles Rams,12,played,73557,73557
+2022,Los Angeles Rams,13,played,71802,71802
+2022,Los Angeles Rams,14,played,74738,74738
+2022,Los Angeles Rams,15,played,77269,77269
+2022,Los Angeles Rams,16,played,71525,71525
+2022,Los Angeles Rams,17,played,70240,70240
+2022,Los Angeles Rams,18,played,68660,68660
+2022,Miami Dolphins,1,played,65786,65786
+2022,Miami Dolphins,2,played,70582,70582
+2022,Miami Dolphins,3,played,66206,66206
+2022,Miami Dolphins,4,played,67260,67260
+2022,Miami Dolphins,5,played,82500,82500
+2022,Miami Dolphins,6,played,66100,66100
+2022,Miami Dolphins,7,played,66224,66224
+2022,Miami Dolphins,8,played,61447,61447
+2022,Miami Dolphins,9,played,62377,62377
+2022,Miami Dolphins,10,played,66563,66563
+2022,Miami Dolphins,11,bye,Bye,
+2022,Miami Dolphins,12,played,66205,66205
+2022,Miami Dolphins,13,played,71732,71732
+2022,Miami Dolphins,14,played,70240,70240
+2022,Miami Dolphins,15,played,70794,70794
+2022,Miami Dolphins,16,played,66328,66328
+2022,Miami Dolphins,17,played,65878,65878
+2022,Miami Dolphins,18,played,66429,66429
+2022,Minnesota Vikings,1,played,66959,66959
+2022,Minnesota Vikings,2,played,69879,69879
+2022,Minnesota Vikings,3,played,66638,66638
+2022,Minnesota Vikings,4,played,60639,60639
+2022,Minnesota Vikings,5,played,66929,66929
+2022,Minnesota Vikings,6,played,66100,66100
+2022,Minnesota Vikings,7,bye,Bye,
+2022,Minnesota Vikings,8,played,66742,66742
+2022,Minnesota Vikings,9,played,58651,58651
+2022,Minnesota Vikings,10,played,70844,70844
+2022,Minnesota Vikings,11,played,65304,65304
+2022,Minnesota Vikings,12,played,66918,66918
+2022,Minnesota Vikings,13,played,66973,66973
+2022,Minnesota Vikings,14,played,66374,66374
+2022,Minnesota Vikings,15,played,66801,66801
+2022,Minnesota Vikings,16,played,66919,66919
+2022,Minnesota Vikings,17,played,78190,78190
+2022,Minnesota Vikings,18,played,60007,60007
+2022,New England Patriots,1,played,65786,65786
+2022,New England Patriots,2,played,67307,67307
+2022,New England Patriots,3,played,65878,65878
+2022,New England Patriots,4,played,78317,78317
+2022,New England Patriots,5,played,65878,65878
+2022,New England Patriots,6,played,67431,67431
+2022,New England Patriots,7,played,65878,65878
+2022,New England Patriots,8,played,82823,82823
+2022,New England Patriots,9,played,65878,65878
+2022,New England Patriots,10,bye,Bye,
+2022,New England Patriots,11,played,65878,65878
+2022,New England Patriots,12,played,66918,66918
+2022,New England Patriots,13,played,65878,65878
+2022,New England Patriots,14,played,63251,63251
+2022,New England Patriots,15,played,62273,62273
+2022,New England Patriots,16,played,65878,65878
+2022,New England Patriots,17,played,65878,65878
+2022,New England Patriots,18,played,70753,70753
+2022,New Orleans Saints,1,played,70078,70078
+2022,New Orleans Saints,2,played,70400,70400
+2022,New Orleans Saints,3,played,70496,70496
+2022,New Orleans Saints,4,played,60639,60639
+2022,New Orleans Saints,5,played,70003,70003
+2022,New Orleans Saints,6,played,70004,70004
+2022,New Orleans Saints,7,played,63290,63290
+2022,New Orleans Saints,8,played,70009,70009
+2022,New Orleans Saints,9,played,70010,70010
+2022,New Orleans Saints,10,played,66544,66544
+2022,New Orleans Saints,11,played,70025,70025
+2022,New Orleans Saints,12,played,71275,71275
+2022,New Orleans Saints,13,played,68709,68709
+2022,New Orleans Saints,14,bye,Bye,
+2022,New Orleans Saints,15,played,70041,70041
+2022,New Orleans Saints,16,played,67431,67431
+2022,New Orleans Saints,17,played,69796,69796
+2022,New Orleans Saints,18,played,70118,70118
+2022,New York Giants,1,played,67805,67805
+2022,New York Giants,2,played,73843,73843
+2022,New York Giants,3,played,79445,79445
+2022,New York Giants,4,played,74044,74044
+2022,New York Giants,5,played,61024,61024
+2022,New York Giants,6,played,78019,78019
+2022,New York Giants,7,played,65664,65664
+2022,New York Giants,8,played,68921,68921
+2022,New York Giants,9,bye,Bye,
+2022,New York Giants,10,played,71615,71615
+2022,New York Giants,11,played,76267,76267
+2022,New York Giants,12,played,93568,93568
+2022,New York Giants,13,played,76128,76128
+2022,New York Giants,14,played,81506,81506
+2022,New York Giants,15,played,61917,61917
+2022,New York Giants,16,played,66919,66919
+2022,New York Giants,17,played,77399,77399
+2022,New York Giants,18,played,69879,69879
+2022,New York Jets,1,played,78827,78827
+2022,New York Jets,2,played,67431,67431
+2022,New York Jets,3,played,73708,73708
+2022,New York Jets,4,played,66578,66578
+2022,New York Jets,5,played,82500,82500
+2022,New York Jets,6,played,78343,78343
+2022,New York Jets,7,played,76624,76624
+2022,New York Jets,8,played,82823,82823
+2022,New York Jets,9,played,83135,83135
+2022,New York Jets,10,bye,Bye,
+2022,New York Jets,11,played,65878,65878
+2022,New York Jets,12,played,77963,77963
+2022,New York Jets,13,played,66973,66973
+2022,New York Jets,14,played,70603,70603
+2022,New York Jets,15,played,75076,75076
+2022,New York Jets,16,played,70043,70043
+2022,New York Jets,17,played,68827,68827
+2022,New York Jets,18,played,66429,66429
+2022,Philadelphia Eagles,1,played,64537,64537
+2022,Philadelphia Eagles,2,played,69879,69879
+2022,Philadelphia Eagles,3,played,64426,64426
+2022,Philadelphia Eagles,4,played,69879,69879
+2022,Philadelphia Eagles,5,played,63919,63919
+2022,Philadelphia Eagles,6,played,69879,69879
+2022,Philadelphia Eagles,7,bye,Bye,
+2022,Philadelphia Eagles,8,played,69879,69879
+2022,Philadelphia Eagles,9,played,68831,68831
+2022,Philadelphia Eagles,10,played,69879,69879
+2022,Philadelphia Eagles,11,played,66241,66241
+2022,Philadelphia Eagles,12,played,69879,69879
+2022,Philadelphia Eagles,13,played,69879,69879
+2022,Philadelphia Eagles,14,played,81506,81506
+2022,Philadelphia Eagles,15,played,48423,48423
+2022,Philadelphia Eagles,16,played,93754,93754
+2022,Philadelphia Eagles,17,played,69796,69796
+2022,Philadelphia Eagles,18,played,69879,69879
+2022,Pittsburgh Steelers,1,played,65841,65841
+2022,Pittsburgh Steelers,2,played,67307,67307
+2022,Pittsburgh Steelers,3,played,67431,67431
+2022,Pittsburgh Steelers,4,played,66578,66578
+2022,Pittsburgh Steelers,5,played,70764,70764
+2022,Pittsburgh Steelers,6,played,67307,67307
+2022,Pittsburgh Steelers,7,played,66224,66224
+2022,Pittsburgh Steelers,8,played,69879,69879
+2022,Pittsburgh Steelers,9,bye,Bye,
+2022,Pittsburgh Steelers,10,played,66544,66544
+2022,Pittsburgh Steelers,11,played,66401,66401
+2022,Pittsburgh Steelers,12,played,65982,65982
+2022,Pittsburgh Steelers,13,played,70325,70325
+2022,Pittsburgh Steelers,14,played,66326,66326
+2022,Pittsburgh Steelers,15,played,73548,73548
+2022,Pittsburgh Steelers,16,played,64761,64761
+2022,Pittsburgh Steelers,17,played,71042,71042
+2022,Pittsburgh Steelers,18,played,65019,65019
+2022,San Francisco 49ers,1,played,62159,62159
+2022,San Francisco 49ers,2,played,71597,71597
+2022,San Francisco 49ers,3,played,77021,77021
+2022,San Francisco 49ers,4,played,71597,71597
+2022,San Francisco 49ers,5,played,72321,72321
+2022,San Francisco 49ers,6,played,69813,69813
+2022,San Francisco 49ers,7,played,71746,71746
+2022,San Francisco 49ers,8,played,73505,73505
+2022,San Francisco 49ers,9,bye,Bye,
+2022,San Francisco 49ers,10,played,71709,71709
+2022,San Francisco 49ers,11,played,78427,78427
+2022,San Francisco 49ers,12,played,71275,71275
+2022,San Francisco 49ers,13,played,71732,71732
+2022,San Francisco 49ers,14,played,71725,71725
+2022,San Francisco 49ers,15,played,68957,68957
+2022,San Francisco 49ers,16,played,71642,71642
+2022,San Francisco 49ers,17,played,62367,62367
+2022,San Francisco 49ers,18,played,71638,71638
+2022,Seattle Seahawks,1,played,68965,68965
+2022,Seattle Seahawks,2,played,71597,71597
+2022,Seattle Seahawks,3,played,68773,68773
+2022,Seattle Seahawks,4,played,63920,63920
+2022,Seattle Seahawks,5,played,70003,70003
+2022,Seattle Seahawks,6,played,68867,68867
+2022,Seattle Seahawks,7,played,70240,70240
+2022,Seattle Seahawks,8,played,68921,68921
+2022,Seattle Seahawks,9,played,63982,63982
+2022,Seattle Seahawks,10,played,69811,69811
+2022,Seattle Seahawks,11,bye,Bye,
+2022,Seattle Seahawks,12,played,68849,68849
+2022,Seattle Seahawks,13,played,71802,71802
+2022,Seattle Seahawks,14,played,68672,68672
+2022,Seattle Seahawks,15,played,68957,68957
+2022,Seattle Seahawks,16,played,73331,73331
+2022,Seattle Seahawks,17,played,68827,68827
+2022,Seattle Seahawks,18,played,68660,68660
+2022,Tampa Bay Buccaneers,1,played,93797,93797
+2022,Tampa Bay Buccaneers,2,played,70400,70400
+2022,Tampa Bay Buccaneers,3,played,69197,69197
+2022,Tampa Bay Buccaneers,4,played,68348,68348
+2022,Tampa Bay Buccaneers,5,played,68299,68299
+2022,Tampa Bay Buccaneers,6,played,67307,67307
+2022,Tampa Bay Buccaneers,7,played,71941,71941
+2022,Tampa Bay Buccaneers,8,played,68912,68912
+2022,Tampa Bay Buccaneers,9,played,69019,69019
+2022,Tampa Bay Buccaneers,10,played,69811,69811
+2022,Tampa Bay Buccaneers,11,bye,Bye,
+2022,Tampa Bay Buccaneers,12,played,67431,67431
+2022,Tampa Bay Buccaneers,13,played,68709,68709
+2022,Tampa Bay Buccaneers,14,played,71725,71725
+2022,Tampa Bay Buccaneers,15,played,69305,69305
+2022,Tampa Bay Buccaneers,16,played,63393,63393
+2022,Tampa Bay Buccaneers,17,played,69298,69298
+2022,Tampa Bay Buccaneers,18,played,69276,69276
+2022,Tennessee Titans,1,played,67805,67805
+2022,Tennessee Titans,2,played,70683,70683
+2022,Tennessee Titans,3,played,68649,68649
+2022,Tennessee Titans,4,played,65781,65781
+2022,Tennessee Titans,5,played,51836,51836
+2022,Tennessee Titans,6,bye,Bye,
+2022,Tennessee Titans,7,played,69459,69459
+2022,Tennessee Titans,8,played,68467,68467
+2022,Tennessee Titans,9,played,73475,73475
+2022,Tennessee Titans,10,played,69240,69240
+2022,Tennessee Titans,11,played,77506,77506
+2022,Tennessee Titans,12,played,69441,69441
+2022,Tennessee Titans,13,played,69879,69879
+2022,Tennessee Titans,14,played,68409,68409
+2022,Tennessee Titans,15,played,70240,70240
+2022,Tennessee Titans,16,played,66634,66634
+2022,Tennessee Titans,17,played,69292,69292
+2022,Tennessee Titans,18,played,70050,70050
+2022,Washington Commanders,1,played,58192,58192
+2022,Washington Commanders,2,played,57687,57687
+2022,Washington Commanders,3,played,64426,64426
+2022,Washington Commanders,4,played,92946,92946
+2022,Washington Commanders,5,played,51836,51836
+2022,Washington Commanders,6,played,61873,61873
+2022,Washington Commanders,7,played,60427,60427
+2022,Washington Commanders,8,played,65515,65515
+2022,Washington Commanders,9,played,58651,58651
+2022,Washington Commanders,10,played,69879,69879
+2022,Washington Commanders,11,played,65865,65865
+2022,Washington Commanders,12,played,53864,53864
+2022,Washington Commanders,13,played,76128,76128
+2022,Washington Commanders,14,bye,Bye,
+2022,Washington Commanders,15,played,61917,61917
+2022,Washington Commanders,16,played,71642,71642
+2022,Washington Commanders,17,played,50827,50827
+2022,Washington Commanders,18,played,62814,62814

@@ -1,0 +1,5 @@
+split,games,from_season,to_season
+train,3584,2004,2017
+validation,512,2018,2019
+test,813,2021,2023
+pandemic_only,108,2020,2020
