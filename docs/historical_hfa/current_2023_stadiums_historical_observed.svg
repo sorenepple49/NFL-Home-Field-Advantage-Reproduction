@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1033">
+<rect width="100%" height="100%" fill="white"/>
+<text x="26" y="40" font-family="Arial" fill="#18334a" font-size="22" font-weight="bold">2023 primary home stadiums: historical observed margins</text>
+<text x="26" y="66" font-family="Arial" fill="#536b7c" font-size="13">Historical descriptive outcomes are not strength-adjusted or causal effects; M5 is a separate model.</text>
+<line x1="523.4" x2="523.4" y1="82" y2="988" stroke="#aa604b" stroke-dasharray="4 4"/>
+<text x="22" y="110" font-size="13" font-family="Arial" fill="#273e53">Gillette Stadium</text>
+<line x1="523.4" x2="979.8" y1="105" y2="105" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="979.8" cy="105" r="4" fill="#087d89"/>
+<text x="1065" y="110" font-size="13" font-family="Arial" fill="#273e53">9.76</text>
+<text x="22" y="139" font-size="13" font-family="Arial" fill="#273e53">M&amp;T Bank Stadium</text>
+<line x1="523.4" x2="884.9" y1="134" y2="134" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="884.9" cy="134" r="4" fill="#087d89"/>
+<text x="1065" y="139" font-size="13" font-family="Arial" fill="#273e53">7.73</text>
+<text x="22" y="168" font-size="13" font-family="Arial" fill="#273e53">Lambeau Field</text>
+<line x1="523.4" x2="844.7" y1="163" y2="163" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="844.7" cy="163" r="4" fill="#087d89"/>
+<text x="1065" y="168" font-size="13" font-family="Arial" fill="#273e53">6.87</text>
+<text x="22" y="197" font-size="13" font-family="Arial" fill="#273e53">Acrisure Stadium</text>
+<line x1="523.4" x2="822.5" y1="192" y2="192" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="822.5" cy="192" r="4" fill="#087d89"/>
+<text x="1065" y="197" font-size="13" font-family="Arial" fill="#273e53">6.40</text>
+<text x="22" y="226" font-size="13" font-family="Arial" fill="#273e53">Lumen Field</text>
+<line x1="523.4" x2="807.1" y1="221" y2="221" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="807.1" cy="221" r="4" fill="#087d89"/>
+<text x="1065" y="226" font-size="13" font-family="Arial" fill="#273e53">6.07</text>
+<text x="22" y="255" font-size="13" font-family="Arial" fill="#273e53">AT&amp;T Stadium</text>
+<line x1="523.4" x2="764.2" y1="250" y2="250" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="764.2" cy="250" r="4" fill="#087d89"/>
+<text x="1065" y="255" font-size="13" font-family="Arial" fill="#273e53">5.15</text>
+<text x="22" y="284" font-size="13" font-family="Arial" fill="#273e53">Caesars Superdome</text>
+<line x1="523.4" x2="754.3" y1="279" y2="279" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="754.3" cy="279" r="4" fill="#087d89"/>
+<text x="1065" y="284" font-size="13" font-family="Arial" fill="#273e53">4.94</text>
+<text x="22" y="313" font-size="13" font-family="Arial" fill="#273e53">Lincoln Financial Field</text>
+<line x1="523.4" x2="738.8" y1="308" y2="308" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="738.8" cy="308" r="4" fill="#087d89"/>
+<text x="1065" y="313" font-size="13" font-family="Arial" fill="#273e53">4.61</text>
+<text x="22" y="342" font-size="13" font-family="Arial" fill="#273e53">GEHA Field at Arrowhead Stadium</text>
+<line x1="523.4" x2="690.9" y1="337" y2="337" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="690.9" cy="337" r="4" fill="#087d89"/>
+<text x="1065" y="342" font-size="13" font-family="Arial" fill="#273e53">3.58</text>
+<text x="22" y="371" font-size="13" font-family="Arial" fill="#273e53">Highmark Stadium</text>
+<line x1="523.4" x2="672.4" y1="366" y2="366" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="672.4" cy="366" r="4" fill="#087d89"/>
+<text x="1065" y="371" font-size="13" font-family="Arial" fill="#273e53">3.19</text>
+<text x="22" y="400" font-size="13" font-family="Arial" fill="#273e53">U.S. Bank Stadium</text>
+<line x1="523.4" x2="664.4" y1="395" y2="395" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="664.4" cy="395" r="4" fill="#087d89"/>
+<text x="1065" y="400" font-size="13" font-family="Arial" fill="#273e53">3.02</text>
+<text x="22" y="429" font-size="13" font-family="Arial" fill="#273e53">Lucas Oil Stadium</text>
+<line x1="523.4" x2="664.0" y1="424" y2="424" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="664.0" cy="424" r="4" fill="#087d89"/>
+<text x="1065" y="429" font-size="13" font-family="Arial" fill="#273e53">3.01</text>
+<text x="22" y="458" font-size="13" font-family="Arial" fill="#273e53">Empower Field at Mile High</text>
+<line x1="523.4" x2="645.9" y1="453" y2="453" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="645.9" cy="453" r="4" fill="#087d89"/>
+<text x="1065" y="458" font-size="13" font-family="Arial" fill="#273e53">2.62</text>
+<text x="22" y="487" font-size="13" font-family="Arial" fill="#273e53">Levi&#x27;s Stadium</text>
+<line x1="523.4" x2="634.2" y1="482" y2="482" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="634.2" cy="482" r="4" fill="#087d89"/>
+<text x="1065" y="487" font-size="13" font-family="Arial" fill="#273e53">2.37</text>
+<text x="22" y="516" font-size="13" font-family="Arial" fill="#273e53">SoFi Stadium</text>
+<line x1="523.4" x2="614.9" y1="511" y2="511" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="614.9" cy="511" r="4" fill="#087d89"/>
+<text x="1065" y="516" font-size="13" font-family="Arial" fill="#273e53">1.96</text>
+<text x="22" y="545" font-size="13" font-family="Arial" fill="#273e53">Paycor Stadium</text>
+<line x1="523.4" x2="597.2" y1="540" y2="540" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="597.2" cy="540" r="4" fill="#087d89"/>
+<text x="1065" y="545" font-size="13" font-family="Arial" fill="#273e53">1.58</text>
+<text x="22" y="574" font-size="13" font-family="Arial" fill="#273e53">Soldier Field</text>
+<line x1="523.4" x2="596.5" y1="569" y2="569" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="596.5" cy="569" r="4" fill="#087d89"/>
+<text x="1065" y="574" font-size="13" font-family="Arial" fill="#273e53">1.56</text>
+<text x="22" y="603" font-size="13" font-family="Arial" fill="#273e53">Reliant Stadium</text>
+<line x1="523.4" x2="557.7" y1="598" y2="598" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="557.7" cy="598" r="4" fill="#087d89"/>
+<text x="1065" y="603" font-size="13" font-family="Arial" fill="#273e53">0.73</text>
+<text x="22" y="632" font-size="13" font-family="Arial" fill="#273e53">Allegiant Stadium</text>
+<line x1="523.4" x2="555.0" y1="627" y2="627" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="555.0" cy="627" r="4" fill="#087d89"/>
+<text x="1065" y="632" font-size="13" font-family="Arial" fill="#273e53">0.68</text>
+<text x="22" y="661" font-size="13" font-family="Arial" fill="#273e53">Mercedes-Benz Stadium</text>
+<line x1="523.4" x2="543.5" y1="656" y2="656" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="543.5" cy="656" r="4" fill="#087d89"/>
+<text x="1065" y="661" font-size="13" font-family="Arial" fill="#273e53">0.43</text>
+<text x="22" y="690" font-size="13" font-family="Arial" fill="#273e53">Bank of America Stadium</text>
+<line x1="523.4" x2="541.5" y1="685" y2="685" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="541.5" cy="685" r="4" fill="#087d89"/>
+<text x="1065" y="690" font-size="13" font-family="Arial" fill="#273e53">0.39</text>
+<text x="22" y="719" font-size="13" font-family="Arial" fill="#273e53">State Farm Stadium</text>
+<line x1="523.4" x2="539.6" y1="714" y2="714" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="539.6" cy="714" r="4" fill="#087d89"/>
+<text x="1065" y="719" font-size="13" font-family="Arial" fill="#273e53">0.34</text>
+<text x="22" y="748" font-size="13" font-family="Arial" fill="#273e53">Nissan Stadium</text>
+<line x1="523.4" x2="531.4" y1="743" y2="743" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="531.4" cy="743" r="4" fill="#087d89"/>
+<text x="1065" y="748" font-size="13" font-family="Arial" fill="#273e53">0.17</text>
+<text x="22" y="777" font-size="13" font-family="Arial" fill="#273e53">Hard Rock Stadium</text>
+<line x1="523.4" x2="529.9" y1="772" y2="772" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="529.9" cy="772" r="4" fill="#087d89"/>
+<text x="1065" y="777" font-size="13" font-family="Arial" fill="#273e53">0.14</text>
+<text x="22" y="806" font-size="13" font-family="Arial" fill="#273e53">Raymond James Stadium</text>
+<line x1="523.4" x2="514.3" y1="801" y2="801" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="514.3" cy="801" r="4" fill="#087d89"/>
+<text x="1065" y="806" font-size="13" font-family="Arial" fill="#273e53">-0.20</text>
+<text x="22" y="835" font-size="13" font-family="Arial" fill="#273e53">Ford Field</text>
+<line x1="523.4" x2="484.7" y1="830" y2="830" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="484.7" cy="830" r="4" fill="#087d89"/>
+<text x="1065" y="835" font-size="13" font-family="Arial" fill="#273e53">-0.83</text>
+<text x="22" y="864" font-size="13" font-family="Arial" fill="#273e53">EverBank Stadium</text>
+<line x1="523.4" x2="474.3" y1="859" y2="859" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="474.3" cy="859" r="4" fill="#087d89"/>
+<text x="1065" y="864" font-size="13" font-family="Arial" fill="#273e53">-1.05</text>
+<text x="22" y="893" font-size="13" font-family="Arial" fill="#273e53">MetLife Stadium</text>
+<line x1="523.4" x2="452.5" y1="888" y2="888" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="452.5" cy="888" r="4" fill="#087d89"/>
+<text x="1065" y="893" font-size="13" font-family="Arial" fill="#273e53">-1.52</text>
+<text x="22" y="922" font-size="13" font-family="Arial" fill="#273e53">Huntington Bank Field</text>
+<line x1="523.4" x2="416.0" y1="917" y2="917" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="416.0" cy="917" r="4" fill="#087d89"/>
+<text x="1065" y="922" font-size="13" font-family="Arial" fill="#273e53">-2.30</text>
+<text x="22" y="951" font-size="13" font-family="Arial" fill="#273e53">Northwest Stadium</text>
+<line x1="523.4" x2="395.2" y1="946" y2="946" stroke="#94b2c4" stroke-width="6"/>
+<circle cx="395.2" cy="946" r="4" fill="#087d89"/>
+<text x="1065" y="951" font-size="13" font-family="Arial" fill="#273e53">-2.74</text>
+</svg>

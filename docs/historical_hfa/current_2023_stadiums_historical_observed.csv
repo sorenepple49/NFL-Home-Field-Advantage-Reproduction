@@ -1,0 +1,31 @@
+rank,stadium_id,label,franchises_2023,games,scored_games,avg_home_margin,home_win_pct
+1,BOS00,Gillette Stadium,New England Patriots,182,182,9.764,76.37
+2,BAL00,M&T Bank Stadium,Baltimore Ravens,169,169,7.734,70.41
+3,GNB00,Lambeau Field,Green Bay Packers,172,172,6.872,69.77
+4,PIT00,Acrisure Stadium,Pittsburgh Steelers,173,173,6.399,70.23
+5,SEA00,Lumen Field,Seattle Seahawks,173,173,6.069,68.21
+6,DAL00,AT&T Stadium,Dallas Cowboys,127,127,5.15,60.63
+7,NOR00,Caesars Superdome,New Orleans Saints,160,160,4.938,62.5
+8,PHI00,Lincoln Financial Field,Philadelphia Eagles,171,171,4.608,59.94
+9,KAN00,GEHA Field at Arrowhead Stadium,Kansas City Chiefs,175,175,3.583,60.57
+10,BUF00,Highmark Stadium,Buffalo Bills,160,160,3.188,59.38
+11,MIN01,U.S. Bank Stadium,Minnesota Vikings,67,67,3.015,62.69
+12,IND00,Lucas Oil Stadium,Indianapolis Colts,135,135,3.007,60.74
+13,DEN00,Empower Field at Mile High,Denver Broncos,171,171,2.62,60.23
+14,SFO01,Levi's Stadium,San Francisco 49ers,84,84,2.369,54.76
+15,LAX01,SoFi Stadium,Los Angeles Chargers / Los Angeles Rams,69,69,1.957,55.07
+16,CIN00,Paycor Stadium,Cincinnati Bengals,166,166,1.578,57.23
+17,CHI98,Soldier Field,Chicago Bears,167,167,1.563,51.5
+18,HOU00,Reliant Stadium,Houston Texans,169,169,0.734,51.78
+19,VEG00,Allegiant Stadium,Las Vegas Raiders,34,34,0.676,50.0
+20,ATL97,Mercedes-Benz Stadium,Atlanta Falcons,56,56,0.429,46.43
+21,CAR00,Bank of America Stadium,Carolina Panthers,166,166,0.386,51.2
+22,PHO00,State Farm Stadium,Arizona Cardinals,148,148,0.345,53.38
+23,NAS00,Nissan Stadium,Tennessee Titans,164,164,0.171,51.22
+24,MIA00,Hard Rock Stadium,Miami Dolphins,160,160,0.138,53.75
+25,TAM00,Raymond James Stadium,Tampa Bay Buccaneers,163,163,-0.196,47.85
+26,DET00,Ford Field,Detroit Lions,163,163,-0.828,44.79
+27,JAX00,EverBank Stadium,Jacksonville Jaguars,154,154,-1.052,46.1
+28,NYC01,MetLife Stadium,New York Giants / New York Jets,228,228,-1.518,46.71
+29,CLE00,Huntington Bank Field,Cleveland Browns,161,161,-2.298,45.65
+30,WAS00,Northwest Stadium,Washington Commanders,164,164,-2.744,41.46
